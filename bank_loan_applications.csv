@@ -1,0 +1,501 @@
+Application_ID,Customer_Name,Age,Gender,Marital_Status,Dependents,Education,Employment_Status,Applicant_Income,Coapplicant_Income,Loan_Amount,Loan_Term_Months,Credit_History,Property_Area,Loan_Purpose,Existing_Loans_Count,Bank_Balance,Approval_Status,Application_Date,Disbursal_Date,Interest_Rate,EMI
+462ad512-3bca-42b6-af6d-c9c631fa9137,Stacey Reyes,62,Other,Divorced,2,Not Graduate,Retired,68012,72412,751399,36,1,Urban,Home,2,462819,Pending,20-02-2025,,9.64,22884.27
+f4b992d3-3b7d-46ca-a9a3-363b1d65eeae,Benjamin Garrett,63,Male,Widowed,2,Not Graduate,Unemployed,127161,13313,697256,120,0,Urban,Personal,2,123980,Rejected,16-06-2025,,12.04,6510.05
+dcf70872-39b0-4227-8baf-d08f888e5095,Joanna Obrien,37,Other,Single,1,Graduate,Unemployed,23789,18880,910970,24,1,Semiurban,Business,2,280696,Rejected,23-07-2025,,6.81,40541.96
+296335f4-17c2-4eb8-8d03-5d0d6e0ed587,Michelle Gibson,39,Other,Married,3,Graduate,Self-Employed,33196,44576,921672,36,1,Urban,Home,3,445381,Rejected,28-05-2025,,12.16,28715.2
+64400ae8-6afe-4dca-ae33-5180440f88eb,Angela Boyd,35,Female,Married,4,PhD,Student,115896,3586,689582,12,0,Urban,Education,4,3375,Approved,28-04-2025,28-04-2025,11.29,63952.98
+cba99c34-b777-4a9a-a03f-ee24be029475,Johnathan Stephens,49,Other,Widowed,2,Not Graduate,Self-Employed,18697,35115,112820,60,0,Rural,Car,2,135889,Pending,04-02-2025,,11.1,2089.05
+4b183896-5208-4284-90bf-2566b4e83be8,Megan Gibson DDS,55,Female,Widowed,3,Not Graduate,Unemployed,84979,59363,228586,120,1,Urban,Business,5,269582,Pending,01-01-2025,,12.25,2138.23
+d546ce97-aa59-4b24-b740-e862406fdb3c,Kevin Taylor,45,Other,Widowed,2,Graduate,Employed,81081,40156,109210,60,1,Semiurban,Business,4,391342,Pending,08-05-2025,,10.53,2011.83
+f15409ff-69aa-4110-a5a4-5d971fd062a0,Miss Carol Watson,57,Female,Single,4,Post Graduate,Retired,44746,19390,487212,180,0,Semiurban,Education,4,281297,Rejected,12-06-2025,,12.59,3047.51
+b2d07a66-be0d-4d09-aac8-b537005d42b1,Amy Thomas,50,Other,Married,1,Not Graduate,Student,74330,69030,139884,240,1,Rural,Business,2,315414,Approved,30-08-2025,30-08-2025,10.49,643.99
+f5c173e0-950c-417c-b647-614e9e48ed31,Kyle Jacobson,62,Female,Divorced,2,Post Graduate,Unemployed,90587,10976,750989,120,1,Semiurban,Education,5,68858,Approved,10-08-2025,10-08-2025,14.02,7135.65
+bcbd5f75-99d3-4a3a-899c-d2f52cb4b5e9,Gregory Green,27,Female,Widowed,3,Not Graduate,Self-Employed,61970,33930,53305,180,0,Rural,Business,2,125623,Pending,13-06-2025,,12.53,333.25
+84c2ae8a-76c3-4671-bd0f-73dd1d19e486,Andrea Brewer,22,Female,Widowed,1,Not Graduate,Retired,30119,16307,595139,24,0,Urban,Home,2,225289,Approved,08-03-2025,08-03-2025,9.67,27195.37
+35f97e3c-fb17-40c4-85ae-c981059fc318,Ronald Norton,59,Male,Divorced,4,Not Graduate,Self-Employed,82991,34152,727164,180,0,Rural,Home,5,379692,Pending,20-03-2025,,7.55,4344.8
+049f0049-c7c9-401f-9eff-59a28a6287fa,Valerie Smith,32,Other,Widowed,2,Not Graduate,Employed,20502,28782,569213,36,0,Urban,Education,3,250600,Approved,17-05-2025,17-05-2025,12.82,17838.5
+07ca1985-fda4-4510-a9a2-a56f533613f6,Mark Tran,64,Other,Married,2,Post Graduate,Retired,30289,44143,489801,180,1,Urban,Education,5,269064,Approved,14-04-2025,14-04-2025,11.47,3033.23
+f524cff5-3728-4cd5-8ad8-ea623ad96c49,Alexander Brown,59,Other,Divorced,2,Graduate,Retired,98441,25063,137184,240,1,Semiurban,Business,2,454547,Pending,13-01-2025,,6.88,610.93
+be767e56-f8bb-4678-abab-d0d2b832d00e,Brittany Walls,37,Female,Single,4,Not Graduate,Retired,35846,73338,303004,120,0,Rural,Personal,3,285960,Approved,24-08-2025,24-08-2025,7.16,2705.83
+5bda15d9-8568-4974-9c24-098dca81dcdf,Olivia Pena,41,Male,Widowed,3,Not Graduate,Retired,23326,60493,558229,180,1,Rural,Car,2,444947,Pending,01-01-2025,,10.65,3431.56
+25650601-fc4c-452e-b050-df46d606a0bf,Nancy Brown,22,Female,Married,3,Not Graduate,Retired,43805,74728,244133,240,0,Rural,Personal,4,354566,Rejected,18-04-2025,,8.47,1103.38
+edc7656a-6bfd-4559-9f7f-d1eca9744743,John James,25,Other,Divorced,3,PhD,Student,21453,12191,737447,240,1,Urban,Home,5,384450,Rejected,02-01-2025,,14.39,3514.86
+c61a40d4-e05e-4098-8d19-8239f3bd5e15,Kathy Alexander,34,Female,Divorced,2,Graduate,Unemployed,24475,44885,885045,36,1,Urban,Business,4,254772,Approved,26-04-2025,26-04-2025,14.06,28041.18
+d5924b66-d1bb-48fb-9eef-68d1f4969472,Catherine Brewer,27,Female,Single,1,Not Graduate,Retired,97381,44639,781347,24,0,Rural,Car,2,56463,Rejected,01-06-2025,,13.44,36931.67
+f1788bdb-1a8c-49a4-9334-2086d82831b0,Scott Stewart,52,Female,Divorced,4,Post Graduate,Employed,75591,33653,119552,240,0,Rural,Home,1,264001,Pending,12-04-2025,,13.62,565.98
+8134ac47-c049-47a0-860f-ea4075874a6f,Christian Berg,41,Male,Divorced,3,PhD,Unemployed,125435,45144,66521,36,0,Rural,Education,2,485426,Rejected,26-02-2025,,7.92,1994.15
+d78deef7-64ce-4512-b7c2-71f0a4b20dcd,Robert Singh,49,Female,Widowed,3,Post Graduate,Self-Employed,123744,24768,884238,120,0,Rural,Education,3,160213,Rejected,09-04-2025,,8.33,7982.46
+8ab32919-343c-44a1-b5a5-c7fdf3cbe875,Lori Hickman,62,Female,Divorced,2,Post Graduate,Student,20325,58279,575458,240,0,Semiurban,Business,2,311538,Rejected,08-08-2025,,7.89,2586.92
+4043f488-5e11-412e-8621-62432782dc0f,Julie Hopkins,55,Male,Divorced,3,PhD,Self-Employed,73732,24049,713351,180,1,Rural,Education,1,183059,Pending,03-08-2025,,8.33,4293.18
+b0de8807-45ae-4bc8-be44-de32ca16091f,Scott Kemp,53,Female,Widowed,2,Graduate,Retired,110222,24659,997420,240,1,Urban,Home,0,231412,Approved,25-03-2025,25-03-2025,9.88,4566.52
+f43ef404-021a-40c4-9fe7-29121548fcf1,Marie Greer,52,Other,Married,0,Not Graduate,Employed,89173,72980,555236,60,1,Rural,Car,3,448386,Approved,26-03-2025,26-03-2025,6.88,9890.6
+428c309a-7998-49c2-a897-d40ecdc2d13a,Nicole Jackson,31,Other,Single,0,Graduate,Student,107718,43361,605149,180,1,Rural,Home,1,395299,Pending,13-02-2025,,7.31,3607.7
+dc6f9a0a-cf78-4d52-8acf-58fa5b1dc6db,Angela Pruitt,21,Female,Widowed,3,PhD,Self-Employed,142243,14153,662451,12,0,Rural,Home,5,432248,Rejected,30-08-2025,,7.36,59267.28
+e242fbbf-b402-49c5-b7d3-0c8d21fc9441,Cesar Jones,37,Female,Divorced,0,PhD,Employed,54671,41798,373051,240,0,Semiurban,Education,0,449146,Pending,08-09-2025,,13.79,1768.73
+a7f0a156-d5ca-402f-accd-fe7093fb5c5a,Anna King,26,Male,Divorced,2,PhD,Unemployed,107857,11536,922319,120,0,Urban,Business,5,117567,Rejected,24-03-2025,,7.55,8266.28
+066e74e7-75c1-4cc0-aec8-c333d75e4cc6,Lisa Shah,56,Other,Widowed,2,Graduate,Employed,109592,74173,457600,360,0,Rural,Education,3,163832,Pending,25-07-2025,,11.46,1416.78
+7be9a7ed-78d2-481d-a0e6-26988b3edc91,Daniel Aguilar,42,Male,Married,0,Graduate,Student,77394,35362,270717,180,0,Urban,Business,2,107566,Pending,14-06-2025,,14.22,1717.85
+6f73a503-434b-4b98-849c-48379d9a92ae,Michael Solomon,60,Other,Divorced,2,PhD,Employed,143955,440,735959,12,1,Urban,Education,5,481933,Pending,29-06-2025,,9.76,67315.72
+5d899642-e150-4230-a9f7-f6d6ece3c5e4,Sarah Golden,34,Female,Widowed,3,Graduate,Retired,124344,27009,762933,120,0,Semiurban,Business,2,377007,Approved,17-01-2025,17-01-2025,13.02,7185.56
+50697615-aacc-4b59-8da2-fbf99772b64f,Brandon Hall,59,Female,Single,1,PhD,Employed,17748,10307,136278,24,0,Rural,Business,2,188084,Pending,25-08-2025,,10.21,6258
+f33f37a2-0287-46f7-bc39-ff086d26b880,Andre Ali,58,Female,Married,0,PhD,Retired,27402,6244,872146,180,1,Rural,Car,0,218537,Rejected,25-07-2025,,9.49,5305.07
+cee7cc78-5411-49c6-8ce7-140c2f6cd968,Lauren Cox,63,Other,Divorced,0,Post Graduate,Self-Employed,60403,43122,619367,36,0,Urban,Car,5,443244,Pending,27-02-2025,,8.7,18701.44
+acb761ad-1ed9-4168-99dd-d7404d6f2a70,Brian Gutierrez,34,Male,Single,3,PhD,Student,15507,15723,630035,120,1,Rural,Education,4,203542,Approved,13-03-2025,13-03-2025,6.9,5612.56
+30b75799-8f34-41de-846f-33a7f7068451,Alexander Mcfarland,28,Female,Widowed,1,Post Graduate,Retired,33442,41319,800795,24,1,Rural,Car,1,141031,Approved,17-03-2025,17-03-2025,7.84,35982.39
+97208152-2347-43d0-82c1-50a8a83310b7,Danielle Gonzalez,57,Other,Widowed,2,Graduate,Retired,91829,67167,730092,36,1,Urban,Education,1,322545,Approved,15-04-2025,15-04-2025,9.84,22275.92
+9251af57-ab7f-4745-afa3-652c168207d0,Jennifer Hunter,54,Male,Divorced,4,Not Graduate,Student,41740,43496,833947,36,0,Rural,Car,0,251834,Rejected,19-03-2025,,9.24,25305.66
+85b38633-eaa7-46f3-9d74-397e45076408,Tina Hancock,58,Male,Single,4,Post Graduate,Student,75698,49829,308762,36,1,Semiurban,Car,1,90597,Pending,22-05-2025,,13.93,9771.46
+4e34b4c9-e3ef-43cf-91d0-844845a425b9,Charles Hernandez,31,Other,Single,1,Not Graduate,Unemployed,59421,67259,625447,240,0,Semiurban,Home,2,126701,Pending,02-02-2025,,11.85,2914.84
+b9b27340-acca-48a8-b4c0-e29815e276ee,Emily Phillips,46,Female,Married,3,Post Graduate,Retired,131633,31504,348437,240,0,Rural,Personal,3,105849,Rejected,15-03-2025,,13.66,1650.14
+b14f71e8-1c82-4f62-9f38-d9c55325f31c,Adam Peterson,54,Other,Single,3,Not Graduate,Employed,136754,70425,126437,120,0,Rural,Personal,0,108896,Approved,01-03-2025,01-03-2025,9.67,1155.53
+600b976c-4a95-4f97-9765-070fb80feff5,Stephanie Barrett,44,Female,Single,1,Graduate,Employed,90981,46308,565675,12,1,Urban,Home,0,179364,Pending,11-07-2025,,14.99,54205.81
+be26519e-5e62-4533-b335-b2d94a01e348,Christine Smith,63,Male,Married,3,PhD,Employed,123879,27955,790051,12,1,Rural,Business,0,267927,Approved,16-07-2025,16-07-2025,11.85,73639.34
+46ba5490-c7b9-4a49-b3a6-e4f3a3f004bb,Christopher Morales,25,Other,Divorced,1,Graduate,Retired,109960,42354,437457,180,0,Rural,Business,2,283822,Approved,24-02-2025,24-02-2025,13.85,2766.92
+2d2e5653-b3a1-4550-b19c-eab0d269f63b,Amanda Sullivan,46,Female,Widowed,1,Not Graduate,Self-Employed,99671,21184,583603,240,1,Semiurban,Car,2,107319,Pending,17-05-2025,,14.66,2788.16
+1155a936-64e8-4d1a-a85b-f5f7c34f4157,Ryan Villanueva,32,Male,Widowed,2,PhD,Self-Employed,78311,55854,594300,60,0,Semiurban,Home,4,476676,Approved,26-08-2025,26-08-2025,7.34,10632.03
+fd7111e5-8254-4998-b5b7-8f81cdc042c1,Brian Johnson,24,Male,Widowed,3,Graduate,Student,69187,59776,546111,12,1,Semiurban,Car,2,118331,Rejected,21-07-2025,,7.23,48799.57
+0fb8eada-c3bf-4c6f-8f9f-90ad3aa3b69a,Kim Osborne,54,Female,Widowed,0,PhD,Retired,102126,36046,751171,60,1,Semiurban,Home,5,6729,Approved,20-08-2025,20-08-2025,12.5,14084.46
+ffd87d24-cc3d-422a-8f4f-151b8bbe9261,Christian Thompson,34,Other,Single,1,PhD,Retired,116639,11018,989405,36,0,Rural,Education,5,299821,Approved,05-04-2025,05-04-2025,10.76,30440.69
+5d21bfe3-8446-4ef4-8bf3-e288c18b2f24,Colleen Thompson,46,Female,Widowed,4,Post Graduate,Employed,97889,7230,755689,120,0,Urban,Car,2,433136,Approved,31-01-2025,31-01-2025,9.33,6884.96
+78ceb97e-5d72-4b7a-9483-11d591d11cd1,Emily Bailey,43,Male,Married,1,Post Graduate,Self-Employed,20967,63240,113857,36,1,Rural,Personal,4,278943,Approved,12-07-2025,12-07-2025,10.94,3508.69
+9321e144-02bc-492d-b0fd-680ac651cf0e,Joseph Walter,44,Male,Divorced,3,Not Graduate,Student,58518,35615,476669,60,0,Rural,Education,3,434597,Approved,05-02-2025,05-02-2025,6.53,8463.26
+6f91a00e-96f2-46e8-8a29-faba9f1072ca,Debra Vargas,60,Male,Married,3,PhD,Self-Employed,96042,14828,854846,180,0,Urban,Business,0,432426,Pending,26-08-2025,,12.35,5335.66
+efa1496f-5439-4260-b72c-5dfa58778399,Jimmy Nelson,51,Male,Divorced,1,PhD,Unemployed,83923,28417,841124,12,1,Urban,Car,3,489175,Rejected,26-04-2025,,14.18,80032.95
+dc56f7e5-ad6a-4757-a270-d2585a358de5,Rebecca Trujillo,34,Male,Married,2,Graduate,Self-Employed,146856,36949,593679,60,1,Urban,Education,0,15642,Rejected,15-03-2025,,10.29,10912.81
+c97ca224-f64d-43d7-8097-bd3c08702e27,Grace Russell,31,Male,Married,3,Graduate,Employed,123821,44121,993598,24,0,Urban,Business,2,205910,Pending,05-07-2025,,11.84,46301.67
+ae24c7c3-b0df-4ee7-8f11-ba02582ff76d,Jade Crawford,33,Male,Single,4,Graduate,Retired,98937,32152,313439,36,1,Rural,Business,4,182751,Approved,04-05-2025,04-05-2025,11.65,9720.96
+3b631281-1183-4062-b0bb-8ae93bb8e448,Sara Cruz,22,Male,Widowed,4,Post Graduate,Unemployed,124323,35156,306017,12,0,Rural,Personal,2,244194,Rejected,31-08-2025,,10.86,28270.87
+4d71b195-e4fa-4de9-99da-2ae7d9a6c51e,Jose Fischer,23,Female,Married,0,PhD,Employed,16917,33638,322925,180,0,Urban,Home,1,283303,Rejected,26-07-2025,,12.79,2023.48
+e897179a-ac1c-4ebe-ace0-3a840701e7f6,Eric Foster,21,Other,Widowed,0,Graduate,Employed,65103,24122,59271,240,0,Urban,Home,3,359457,Approved,11-02-2025,11-02-2025,9.98,271.61
+22c87c3e-5b72-436e-9e22-3f569923d815,Virginia Simon,49,Male,Single,4,Not Graduate,Self-Employed,43187,40632,841044,60,1,Urban,Car,1,47686,Pending,04-04-2025,,10.36,15469.6
+b4af8481-c51e-4621-9bc1-710624713401,Robert Stephens,34,Other,Widowed,4,Graduate,Unemployed,33770,15861,900363,180,1,Semiurban,Education,0,373092,Pending,30-01-2025,,7.83,5393.67
+5d08badd-1389-4d99-8c5b-1faf7998af86,David Jackson,44,Female,Widowed,3,Graduate,Employed,30505,13205,727759,120,0,Rural,Personal,3,132615,Pending,29-03-2025,,7.91,6544.37
+a7380dd1-726b-44a6-ad94-e275a5399fdb,Noah Clayton,33,Female,Widowed,2,Post Graduate,Unemployed,148504,7782,119708,36,0,Rural,Car,2,456162,Pending,06-03-2025,,7.52,3575.28
+6703e2c2-0b9d-435b-8b27-f770b69a08d4,Matthew Keller,48,Male,Divorced,2,Graduate,Unemployed,121632,60311,896821,120,1,Semiurban,Business,0,146627,Pending,24-01-2025,,11.28,8316.52
+78047f5d-402a-41b6-858d-83d349a972a8,Patrick Boyer,63,Other,Divorced,4,Graduate,Student,136827,19223,372688,240,1,Urban,Car,4,475573,Rejected,16-05-2025,,8.81,1689.67
+aa99420d-ad6e-41ce-89d0-5698ca2c267f,Cynthia Riddle,50,Other,Widowed,1,Graduate,Self-Employed,87739,10653,136961,360,1,Urban,Education,0,495040,Rejected,15-03-2025,,14.37,435.12
+980e124e-6b5b-4a98-b7c8-d207a5131b54,Jennifer Hancock,38,Male,Divorced,3,PhD,Student,67478,9861,867679,36,1,Rural,Education,1,384082,Rejected,22-08-2025,,6.77,25733.91
+cbec70c0-0efb-4026-9605-ade23ee485fc,Chad Nelson,34,Male,Single,1,Post Graduate,Employed,143374,18794,628652,60,1,Semiurban,Car,3,246597,Approved,24-01-2025,24-01-2025,7.77,11291.64
+04db74b6-703b-4064-8cc7-7dc614332c97,Amber Calhoun,26,Female,Divorced,4,Not Graduate,Employed,79201,39234,837327,60,0,Semiurban,Personal,4,148561,Pending,21-04-2025,,9.06,15219.81
+7f2c572b-3799-4b61-a2e9-1ef88270f498,Kristin Phillips,45,Other,Divorced,1,Not Graduate,Retired,148012,71292,412346,180,0,Urban,Car,1,140028,Approved,03-05-2025,03-05-2025,8.57,2487.13
+59db9aef-9579-41d3-a466-52fb8f606631,Matthew Thompson,63,Male,Widowed,2,Not Graduate,Unemployed,129991,1170,787939,60,1,Urban,Business,5,446506,Approved,13-03-2025,13-03-2025,14.15,14990.54
+d5cdb24a-6bdc-443c-916d-0b44d141e2b8,Chad Cummings,50,Other,Widowed,0,Not Graduate,Employed,127236,54374,193866,60,0,Urban,Business,0,284637,Pending,23-03-2025,,9.14,3526.42
+72f66b32-6193-447e-869c-c022d440e705,Pamela Bell,62,Female,Widowed,0,Not Graduate,Unemployed,118070,6075,410783,360,1,Rural,Business,2,446856,Pending,06-08-2025,,6.91,1219.91
+2d33e5fd-543c-4eae-a0e3-8fb429091a3d,Jeffery Trujillo,37,Other,Married,3,Post Graduate,Unemployed,81919,29918,326737,36,0,Urban,Business,4,467805,Pending,01-04-2025,,11.29,10100.71
+bfbd39f2-6a0c-459a-b5d6-5f50b712479a,Amy Daniels,59,Other,Widowed,1,PhD,Retired,58431,46037,380480,60,1,Semiurban,Car,0,257060,Rejected,15-04-2025,,8.3,6867.66
+75138167-1b26-40e3-a5d1-01daed11da06,Stacey Carey,34,Other,Married,3,Graduate,Student,125743,53376,705871,240,0,Urban,Business,2,279891,Approved,06-08-2025,06-08-2025,6.85,3142.6
+e23e9769-67a4-46cb-b12b-fcaab8fbd1ea,Katherine Wall,57,Female,Married,2,Post Graduate,Employed,63749,69338,343000,60,0,Semiurban,Business,2,145385,Rejected,09-02-2025,,14.27,6532.44
+6d1a984c-71cd-4add-a384-6c665796e14c,Angela Evans,28,Male,Widowed,4,Graduate,Employed,144703,23440,403850,12,1,Urban,Education,5,375216,Approved,27-07-2025,27-07-2025,8.64,36561.89
+5eb0eea8-bf63-4e7f-93af-814bbc9a26ba,Michael David,36,Male,Widowed,1,PhD,Employed,91032,4105,820657,36,0,Urban,Education,4,141924,Pending,06-03-2025,,10.5,25189.61
+e86e47a5-5ed9-4a07-b7e5-bb23d5c66808,Nathan Scott,62,Male,Widowed,1,Not Graduate,Unemployed,116473,31042,75328,12,0,Semiurban,Personal,4,183131,Pending,21-03-2025,,7.81,6767.59
+ba561275-4fb8-4299-aa51-98205be25401,Yolanda Hill,28,Other,Single,4,Post Graduate,Student,22039,67593,735765,360,0,Semiurban,Home,4,76325,Pending,26-03-2025,,8.77,2223.03
+9fae406b-17f4-42b0-abaf-b8fa2bc4eeb4,Carol Rivas,23,Other,Divorced,3,Graduate,Unemployed,139494,2205,990003,120,1,Semiurban,Home,4,413411,Pending,24-06-2025,,8,8910.03
+72afd6c5-e644-4152-9a46-f2a7791d194e,Michelle Oliver,36,Male,Widowed,2,Not Graduate,Retired,67536,29483,366666,180,0,Urban,Car,3,447982,Pending,06-08-2025,,7.42,2188.18
+747a615d-3b00-4ebb-b91d-afb3de9512f3,Ruben Wall,30,Other,Widowed,3,Not Graduate,Retired,28331,41539,189401,120,0,Urban,Car,0,476770,Approved,18-02-2025,18-02-2025,11.21,1755.27
+c4a4067c-e82d-4e19-8ee2-4272bd9ed634,April Wright,41,Male,Married,3,Graduate,Student,53369,51804,440926,180,1,Rural,Education,0,257032,Approved,31-08-2025,31-08-2025,7.8,2640.66
+41d239f6-358a-43aa-85db-7be7b07872f5,Becky Bowers,54,Male,Married,1,Graduate,Retired,47749,40358,444066,120,1,Urban,Education,1,252531,Pending,17-07-2025,,7.74,3986.97
+4dd9dd0d-34f2-408c-8930-747368ff0253,Katherine Hernandez,65,Female,Married,2,Post Graduate,Unemployed,126881,72762,463585,12,1,Semiurban,Business,3,131641,Approved,04-04-2025,04-04-2025,7.86,41668.57
+1a22498f-d372-4851-8b15-aa897c928284,Jessica Craig,48,Male,Divorced,1,Graduate,Student,75145,68464,354889,24,0,Rural,Personal,3,115311,Approved,16-06-2025,16-06-2025,9.36,16171.11
+f80b44a6-27df-41cb-b53e-78b8fe6f092c,Crystal Bryant,29,Male,Divorced,2,PhD,Unemployed,55174,55956,159435,24,0,Rural,Education,3,31891,Approved,09-04-2025,09-04-2025,14.5,7606.38
+99664e9a-968b-4d71-8ac9-bd58fb309a9b,David Thomas,25,Female,Divorced,3,PhD,Unemployed,19124,4074,342223,36,0,Urban,Car,2,311186,Pending,31-03-2025,,12.94,10736.3
+6b02ca08-5854-4252-8604-fb3a0857f8d4,Derek Ferguson,28,Other,Single,1,Not Graduate,Student,143881,69438,253478,180,1,Urban,Home,1,260350,Rejected,06-02-2025,,9.27,1538.75
+8afa8770-7531-43d3-b9fe-84fe87db8ba8,Joann Hutchinson,24,Other,Divorced,0,PhD,Employed,69542,45773,205601,120,0,Semiurban,Car,0,150613,Pending,05-04-2025,,14.48,1961.43
+41401254-9ca2-4de7-9273-c42bbf7ca752,Shelly Foster,43,Female,Single,4,Not Graduate,Employed,72915,16066,977246,12,0,Semiurban,Business,4,363510,Pending,11-06-2025,,8.56,88408.19
+3d06c140-006a-4160-b768-9b043bdcac57,Michelle King,21,Male,Widowed,1,Graduate,Student,84116,56180,799444,120,1,Semiurban,Education,4,408045,Approved,13-01-2025,13-01-2025,13.04,7530.76
+885d3b71-85df-4c15-b3df-f5659e4bafd1,Shelia Johnson,27,Male,Single,4,Graduate,Retired,72092,20042,264293,24,1,Semiurban,Education,0,48689,Pending,31-07-2025,,8.91,11993.4
+d7aacd49-71d7-4469-8b9c-ac286b77ecd7,Aaron Brown,50,Other,Divorced,0,Post Graduate,Retired,92369,40660,562059,120,0,Semiurban,Home,1,469287,Pending,22-04-2025,,9.51,5129.26
+211653e7-ab7c-4211-8be1-1e9ea3f0124f,Tamara Brown,61,Male,Widowed,2,Graduate,Unemployed,114728,9626,505904,36,0,Rural,Home,4,73590,Approved,01-01-2025,01-01-2025,7.27,15074.53
+08e8eb26-4edf-4a8b-b9cd-63841d0ebb4b,Erik Brewer,30,Female,Divorced,2,PhD,Unemployed,40668,15590,728077,60,0,Rural,Home,4,69160,Rejected,27-05-2025,,11.61,13543.45
+c0325dec-7ee9-4fc3-903d-8d246253f7ff,Jay Pineda,63,Female,Divorced,4,Graduate,Self-Employed,44580,12372,62917,360,0,Urban,Car,4,255568,Pending,11-08-2025,,9.45,191.29
+85854278-7ac0-46c3-9d2f-8f3eb808510b,Shelly Zamora,23,Female,Widowed,2,Post Graduate,Retired,81068,70934,582635,60,0,Semiurban,Personal,4,352092,Rejected,13-03-2025,,10.09,10690.38
+b8251115-de81-41de-9f24-4cbb47c1e3e7,Michael Greer,44,Male,Divorced,1,PhD,Retired,141725,3253,403908,240,1,Semiurban,Home,0,325937,Rejected,04-02-2025,,8.63,1828.19
+06869765-05d9-4ea9-badf-6c9d65676db0,Miguel Martinez,46,Other,Married,2,PhD,Self-Employed,93425,20797,50292,60,1,Semiurban,Business,2,318486,Approved,14-02-2025,14-02-2025,12.18,940.29
+b561ac9e-a826-428d-97ce-80c26d004953,Tanya Murray,37,Male,Divorced,0,Graduate,Unemployed,73734,74681,524349,360,0,Rural,Car,3,437040,Pending,11-02-2025,,9.24,1591.11
+b704d148-0629-4ead-b40b-db4d9889dd56,Elizabeth Mcintosh,49,Male,Widowed,3,Post Graduate,Unemployed,89040,52349,494321,24,1,Semiurban,Car,4,125689,Approved,08-04-2025,08-04-2025,7.4,22120.86
+6351cb8b-2023-486d-9c98-3a905daf60aa,Sean Vega,53,Female,Widowed,2,PhD,Student,49897,36248,900990,180,0,Rural,Business,2,52340,Approved,13-08-2025,13-08-2025,13.61,5686.75
+146f2902-4903-4bb2-8274-1e91d56315bb,Jacob Conner,46,Other,Single,4,Graduate,Retired,101635,28265,733997,240,0,Semiurban,Personal,4,458152,Pending,30-04-2025,,6.89,3269.04
+4db7978a-e2c9-4236-b31d-9dd5d8a29f73,Sarah Wiley,60,Male,Widowed,4,Not Graduate,Unemployed,49679,62705,755002,180,0,Semiurban,Education,3,180916,Approved,09-04-2025,09-04-2025,8.13,4535.46
+a6e41237-4220-46ac-b178-e6fcc965bb40,Jason Cardenas,23,Other,Divorced,1,PhD,Self-Employed,70442,8430,452589,360,0,Semiurban,Home,2,330555,Pending,28-04-2025,,9.4,1375.37
+d83eedfa-a22f-4a16-aa50-4c35ea9dc751,David Poole,52,Male,Divorced,2,Post Graduate,Retired,102628,24896,924049,240,1,Semiurban,Business,5,411729,Approved,11-04-2025,11-04-2025,8.32,4170.54
+22bf4465-0419-45ab-9ed0-d1f7eda38859,Karen Powell,30,Male,Divorced,3,Post Graduate,Retired,94825,37711,96512,240,1,Urban,Business,5,155137,Rejected,31-08-2025,,10.9,445.97
+171ad43e-7496-4733-8231-5c2f47320b88,Mrs. Kathryn Andersen,45,Male,Widowed,4,Graduate,Employed,88918,26421,612571,180,0,Urban,Home,4,223106,Approved,23-02-2025,23-02-2025,14.3,3889.83
+acc6c5d0-7b65-4837-b421-02b580f8a4ff,Richard Cook,26,Other,Married,4,PhD,Retired,127821,14499,257748,360,0,Urban,Personal,1,86916,Pending,31-07-2025,,11.13,795.65
+cb2255a8-a2f4-4681-b782-a5711b0fae58,Jason Murray,31,Female,Divorced,1,Post Graduate,Student,64256,10130,83253,24,1,Urban,Personal,1,49509,Pending,21-04-2025,,11.15,3855.65
+e71ae4fb-bdce-4d15-b734-0cbdad3b4b7d,Charles Pittman,51,Other,Widowed,3,Post Graduate,Retired,40357,2591,494846,360,1,Semiurban,Business,2,103998,Rejected,24-02-2025,,10.9,1524.4
+4426c14e-6bdc-4053-899a-d442aaa2dd63,Karen Chandler,28,Male,Married,2,PhD,Student,21986,53872,503200,120,0,Urban,Car,1,280983,Pending,06-05-2025,,10.33,4626.5
+9021daf8-d37d-4757-ac11-399ef001f039,Kyle Green,57,Female,Married,1,PhD,Employed,95522,13017,122494,36,0,Semiurban,Personal,2,132176,Rejected,25-04-2025,,7.99,3674.48
+647305ac-c61f-49e1-8cdb-e534cde91816,Matthew Hernandez,49,Female,Single,3,PhD,Employed,78037,3922,238962,36,0,Urban,Car,4,442365,Rejected,28-03-2025,,6.6,7075.93
+029dd059-6cdf-4158-97e8-a5d2bdb2b1e0,Jamie Sanchez,52,Other,Widowed,4,Graduate,Employed,29051,35919,525305,24,0,Rural,Personal,4,373715,Approved,08-08-2025,08-08-2025,13.15,24765.94
+96961710-b6dd-4b28-b7c8-f939223b9c2f,Bradley Lozano,56,Female,Widowed,1,Post Graduate,Employed,129747,1159,566302,120,0,Rural,Car,0,419990,Pending,05-02-2025,,9.27,5156.65
+8bc4d8fa-0c85-4967-b0d7-61e878180ee4,Richard Mason,26,Other,Widowed,0,Graduate,Unemployed,128395,918,90865,12,1,Rural,Business,3,414635,Rejected,21-06-2025,,7.97,8175.58
+e2ee204a-016c-4691-b52f-4c42246892d1,Katie Williams,42,Female,Divorced,3,Not Graduate,Student,119095,49330,121826,180,0,Urban,Education,2,109937,Pending,07-01-2025,,13.14,765.74
+d4652ada-9bbc-41b2-921c-0a2313668e1f,John Butler,55,Other,Single,1,PhD,Employed,44992,46133,727060,120,0,Rural,Home,5,371701,Pending,09-01-2025,,8.02,6544.75
+ee840f1b-b8e9-4850-a55b-38bc747cb5f3,David Garcia,30,Male,Widowed,3,Post Graduate,Retired,17327,3229,677951,180,0,Urban,Personal,2,218443,Pending,12-05-2025,,13.83,4287.29
+8ae632fb-2eb4-4855-ab5e-f5908ece1f3c,Sophia Ayers,47,Female,Divorced,2,Graduate,Self-Employed,64041,49364,724284,240,1,Urban,Business,3,301258,Pending,18-02-2025,,7.54,3245.4
+5d6ad222-d4ed-4a14-a5ae-3b8de73b4a90,John Ortiz,53,Female,Married,4,Post Graduate,Student,88239,19348,775165,360,0,Semiurban,Business,3,333181,Rejected,30-01-2025,,12.52,2422.82
+60880239-7c0c-4116-b029-1bb7de3299b8,Danielle Taylor,49,Male,Divorced,3,Graduate,Self-Employed,37825,57650,354697,36,0,Rural,Car,3,64661,Rejected,09-06-2025,,7.48,10589.68
+e8c06a17-9165-4f62-9065-6938f86b980e,Jeffery Salazar,48,Male,Divorced,1,PhD,Student,16906,66353,542044,36,0,Rural,Personal,3,1056,Rejected,23-02-2025,,10,16562.46
+b624d5cf-1bf1-423c-88b0-ebcc3f27cce9,Emily Velasquez,39,Other,Divorced,4,Not Graduate,Student,78427,49778,113358,360,0,Semiurban,Home,3,496144,Rejected,04-08-2025,,14.54,360.67
+6fce7188-39a6-4bcd-98bc-a46b71b8d009,James Charles,47,Other,Widowed,3,PhD,Employed,60748,37933,463331,240,0,Rural,Business,4,413551,Rejected,17-03-2025,,9.35,2111.05
+addeb3f5-6745-467b-9cf8-dab194c19e53,Mary Gill,45,Male,Widowed,3,Graduate,Self-Employed,58370,49911,270400,60,1,Urban,Personal,2,140713,Approved,20-02-2025,20-02-2025,14.37,5154.27
+4be88632-bd12-4c7d-8bed-de3c95520262,John Garner,25,Male,Divorced,1,PhD,Student,74371,43785,732804,360,1,Urban,Home,1,465168,Pending,02-03-2025,,7.73,2192.92
+4c865579-b808-469d-853c-8bfdc0369c6c,April Ray,53,Other,Divorced,0,Graduate,Unemployed,75906,29863,777359,24,1,Semiurban,Education,4,42390,Pending,04-07-2025,,8.15,35029.74
+66e7802d-77a8-4fa6-b1ef-f32258282e71,Henry Peters,52,Other,Married,4,Graduate,Retired,93184,21354,404659,24,0,Urban,Car,2,446865,Approved,03-06-2025,03-06-2025,6.81,18009.01
+ddc0cecb-e8dc-4e5e-8a37-d1e2ee5d73b9,Robert Williams,21,Male,Widowed,2,Not Graduate,Self-Employed,18483,467,340345,120,0,Rural,Home,5,322084,Rejected,02-09-2025,,7.69,3054.31
+3ed55f87-a2e8-45e9-b80b-48436fbb997d,Casey Franklin MD,56,Other,Divorced,0,Not Graduate,Retired,107772,53587,717610,60,1,Rural,Car,5,425990,Rejected,29-04-2025,,14.34,13675.25
+cfcc00d8-3fe0-44de-8b17-d366053f2d44,Ronnie Robles,61,Other,Widowed,2,Graduate,Retired,88521,11228,548533,24,0,Semiurban,Car,3,150889,Rejected,25-03-2025,,10.72,25305.66
+1895d84b-5397-4e15-954c-6f2f47f6d2a5,Paul Patton,44,Other,Divorced,1,Not Graduate,Self-Employed,145130,16980,752440,240,0,Semiurban,Car,4,190056,Approved,28-08-2025,28-08-2025,11.19,3485.99
+8b2b68ec-b5a7-45f2-a763-6ea812c6210b,Michael Gordon,36,Female,Single,4,Not Graduate,Student,147536,49430,723119,360,0,Rural,Personal,1,489514,Rejected,16-04-2025,,14.82,2306.35
+c6278435-cd56-46f5-95d7-59fec518956c,Toni Meyer,63,Other,Divorced,1,Post Graduate,Self-Employed,69523,23539,481559,60,0,Semiurban,Car,3,490608,Approved,24-08-2025,24-08-2025,10.59,8875.93
+a793a45b-2a18-40f5-ae95-c71efd24e607,Douglas Hull MD,41,Other,Single,2,Graduate,Unemployed,19055,16078,112540,120,1,Urban,Home,1,357951,Pending,06-08-2025,,8.91,1021.39
+e911e5d6-c4f9-4046-a7fb-78fe7482939b,Samantha Adams,41,Male,Widowed,1,Not Graduate,Retired,93721,70792,545532,180,1,Semiurban,Car,3,286489,Pending,25-06-2025,,10.87,3360.17
+c4345080-a982-4f05-a9d8-920075563292,Kristen Wilson,26,Male,Widowed,4,Not Graduate,Unemployed,47042,55848,406153,24,0,Semiurban,Home,3,203137,Pending,14-04-2025,,12.71,19073.96
+68fdf998-de0b-4530-ac0a-c612c2c2904b,Eddie Graves,55,Female,Divorced,3,Post Graduate,Self-Employed,80056,38194,547254,24,1,Rural,Business,2,71170,Rejected,20-08-2025,,9.11,24879.53
+9193c8c9-2c50-4b18-b119-7fb1926b7cec,Jacob Barron,22,Other,Single,0,PhD,Retired,37348,888,238574,60,0,Semiurban,Business,3,425284,Pending,19-01-2025,,6.79,4246.22
+d10a0f6f-fe58-44eb-801b-f7055fd2b595,Cynthia Lucas,30,Other,Single,2,PhD,Student,122623,54997,336235,240,1,Semiurban,Car,2,288309,Pending,11-05-2025,,6.54,1492.6
+f807851d-d69c-4390-97ea-27c93b317c50,Ashley Jordan,51,Other,Widowed,1,Not Graduate,Student,105485,42414,721656,240,0,Rural,Personal,5,410804,Rejected,07-01-2025,,14.19,3433.58
+f4f20fc2-d9c7-4735-8401-f32b4ba64ba1,Mrs. Jocelyn Jones,36,Female,Divorced,1,PhD,Self-Employed,85120,66463,978286,360,0,Semiurban,Car,4,137694,Rejected,09-08-2025,,12.57,3059.05
+f525ca85-8975-44c5-b493-2760828e2c08,Tom Nguyen,48,Other,Divorced,3,PhD,Self-Employed,117167,46523,646659,120,0,Urban,Business,0,456829,Pending,28-01-2025,,13.42,6112.01
+6d323d5c-1a93-4fcf-90e4-0abc7787af05,Margaret Hodge,37,Other,Widowed,2,Not Graduate,Self-Employed,36884,39514,713337,360,0,Urban,Car,3,291540,Approved,21-08-2025,21-08-2025,11.87,2216.69
+ea82314b-d119-4172-8bd4-182ae39de643,Rebekah Anderson,42,Other,Single,3,Graduate,Student,36147,64660,777657,60,1,Urban,Home,1,433961,Pending,22-02-2025,,12.04,14521.45
+aa35ebb9-2a25-42fd-b2af-03a46382fa01,Sandra Fuller,58,Other,Single,1,Post Graduate,Unemployed,31145,59311,688275,12,1,Semiurban,Education,2,324956,Rejected,20-03-2025,,7.51,61663.7
+53904e75-4799-4413-b8ef-2d324e4aa3a3,Brianna Williams,36,Other,Single,4,PhD,Student,137824,5640,876743,240,0,Rural,Car,5,247858,Rejected,07-05-2025,,12.11,4095.49
+678a567a-257e-4e78-8aac-8ab1b950bd86,Michele Ortiz,32,Female,Single,2,Post Graduate,Retired,82102,74388,610895,180,1,Semiurban,Personal,5,259148,Pending,01-03-2025,,10.79,3760.06
+127781fc-05bf-4870-9e7b-90d54094c830,Patricia Garrett,38,Female,Married,2,PhD,Self-Employed,125593,6855,481382,36,0,Rural,Car,1,170712,Rejected,11-05-2025,,8.15,14461.52
+f88558e3-e4b6-42af-b88c-7e94b249e471,Michelle Nelson,36,Male,Widowed,2,Post Graduate,Student,89279,3075,346494,180,0,Semiurban,Car,0,15562,Approved,06-03-2025,06-03-2025,14.68,2207.55
+bc60cffe-4446-4dfd-95cd-10ea46446c42,Brandy Potter,52,Male,Widowed,4,Graduate,Unemployed,90444,17414,852358,12,0,Semiurban,Home,0,7292,Approved,30-08-2025,30-08-2025,8,76712.22
+3d404f48-fad8-4ff3-bd34-9792ba6c383b,James Parker,57,Other,Single,2,PhD,Unemployed,122563,31890,618279,24,1,Rural,Home,4,175923,Rejected,04-04-2025,,11.76,28791.19
+49b1ef1a-ff92-46a5-88ff-b207c4f4d4f3,Jessica Johnson,29,Female,Widowed,3,Post Graduate,Self-Employed,136386,16422,858096,12,0,Semiurban,Car,5,233165,Rejected,14-06-2025,,7.28,76713.78
+193db1d2-c958-44a3-a4dd-e1327a8beafb,Edward Bird,44,Male,Divorced,4,Graduate,Unemployed,84444,14433,203288,120,1,Urban,Education,3,338950,Pending,24-03-2025,,13.67,1925.65
+8dd31800-abef-4215-90af-45e52d23df85,Susan Merritt DDS,21,Other,Divorced,0,PhD,Student,46630,49943,372722,360,0,Urban,Home,2,19519,Approved,22-04-2025,22-04-2025,11.64,1155.85
+abb4827c-4353-42bd-929b-4d8f1e826e1a,Teresa Miller,35,Other,Widowed,4,Post Graduate,Self-Employed,80292,47525,377866,12,1,Rural,Personal,0,266296,Rejected,15-08-2025,,13.17,35635.91
+d9381a1b-79bd-4450-af4c-9946b634677c,Robert Bryan,23,Other,Single,2,Not Graduate,Unemployed,81674,7710,672355,120,1,Rural,Business,5,443166,Pending,10-02-2025,,10.01,6163.81
+0b5f4c5e-27dc-41d5-85df-b001c7a05666,Corey Taylor,53,Other,Divorced,4,PhD,Retired,60735,56367,125534,12,1,Semiurban,Personal,4,411528,Approved,18-08-2025,18-08-2025,12.36,11754.17
+16daec36-6a7f-4c65-895c-e656957e8e33,Elizabeth Murray,63,Female,Widowed,3,Graduate,Unemployed,132907,41887,970165,60,1,Urban,Home,1,83963,Approved,21-05-2025,21-05-2025,6.75,17260.85
+85c42035-44a7-4410-99d2-22192272a079,David Moore,58,Male,Single,0,Post Graduate,Retired,116825,45578,196856,180,1,Semiurban,Home,2,499811,Rejected,10-02-2025,,13.53,1241.61
+e41be6ab-d2bd-439d-85e9-ba6f5f869ba6,Craig Gibbs Jr.,56,Male,Widowed,2,PhD,Self-Employed,133789,20736,855054,12,0,Rural,Home,2,260111,Pending,03-07-2025,,6.98,76228.06
+72ee14e1-165e-447d-bfdc-00fd7df5bc11,Scott Briggs,47,Male,Divorced,1,Not Graduate,Unemployed,107823,12882,210145,360,0,Semiurban,Home,1,498820,Rejected,17-07-2025,,12.59,657.23
+da266997-8164-4fd1-b59f-de7f071edb65,Ashley Williams,55,Male,Single,0,Post Graduate,Retired,71858,16831,325622,240,0,Semiurban,Car,5,196401,Approved,27-05-2025,27-05-2025,13.4,1538.56
+65be1476-5aac-4625-a0f0-4a325a6a5518,Debbie Butler,49,Female,Single,1,Not Graduate,Retired,97408,42768,987000,36,0,Urban,Car,5,446114,Rejected,15-04-2025,,12.65,30884.88
+d1d36a7b-b014-454c-a894-0bbcf337e0c0,Danielle Gutierrez,63,Other,Divorced,1,Not Graduate,Unemployed,94634,42874,859076,24,0,Urban,Home,4,87188,Approved,10-01-2025,10-01-2025,10.9,39696.47
+cc81a1c4-a994-4196-9248-aa6be578d0e9,Laura Morales,51,Other,Married,2,PhD,Retired,34971,32493,890740,36,1,Rural,Business,1,154219,Approved,14-05-2025,14-05-2025,6.55,26363.43
+96e25229-1da7-4ecd-bf1b-29499f344de9,Casey Holmes,44,Female,Divorced,3,Not Graduate,Unemployed,38353,23338,842354,36,1,Semiurban,Business,0,474802,Pending,03-02-2025,,13.39,26531.81
+9159d953-b3cf-487e-9eb7-5854e0c6851b,Billy Cummings,22,Other,Widowed,2,Post Graduate,Employed,105501,57367,946433,120,1,Rural,Car,1,41203,Rejected,13-02-2025,,11.64,8804.98
+d4a94624-8e32-4ad1-b395-2fa8cec87131,Tanya Harris,43,Other,Divorced,1,Not Graduate,Student,81828,23027,491300,360,1,Rural,Personal,5,430584,Approved,03-05-2025,03-05-2025,7.06,1461.07
+dfdb6c42-7997-42b1-9b03-10bc10c46c6f,Johnny Harris,30,Male,Married,4,Not Graduate,Student,125981,797,816409,36,1,Urban,Home,1,411775,Approved,09-01-2025,09-01-2025,12,25399.39
+dae8c4bd-cbe8-48a0-be80-a1c42e6030e0,Paula Smith,57,Other,Widowed,0,Graduate,Employed,79441,28061,910762,60,0,Semiurban,Personal,1,173338,Pending,11-08-2025,,12.51,17078.31
+47f12a4a-535d-428d-9c71-8aa5506a79b6,David Cox,54,Female,Single,0,Not Graduate,Student,55977,25696,803985,360,1,Urban,Personal,2,472000,Approved,20-04-2025,20-04-2025,11.88,2498.61
+e3249569-dea7-4e18-b5d9-ab32c4caa1eb,Kathy White,26,Female,Widowed,0,PhD,Employed,135721,40410,375903,12,1,Rural,Car,1,292163,Pending,14-07-2025,,14.11,35745.24
+da6bad9d-273b-40c5-8edc-59792d86c893,Logan Collins,39,Other,Widowed,4,PhD,Employed,68291,47864,271254,240,1,Semiurban,Car,4,433631,Rejected,28-07-2025,,9.62,1238.95
+83d5ef4e-d3a8-45c4-a8e4-7e7682c498ed,Alexandra Hogan,54,Other,Divorced,4,Not Graduate,Self-Employed,28774,47701,349125,180,1,Semiurban,Car,2,305991,Approved,12-02-2025,12-02-2025,12.86,2189.01
+82842bc7-73b8-4645-87ec-8c18413706a0,Daniel Bernard,28,Male,Married,3,Graduate,Self-Employed,81606,27350,243475,180,1,Rural,Education,2,50408,Rejected,01-03-2025,,6.59,1441.78
+4bb44562-4802-422c-b7c1-9c4d91924b28,Hannah Bowers,50,Other,Single,1,PhD,Student,112958,51282,655787,12,1,Urban,Education,4,412449,Rejected,28-06-2025,,12.87,61682.23
+bca33897-150d-418f-a8e3-8803956fc219,Timothy Taylor,40,Male,Divorced,3,Not Graduate,Unemployed,120472,34723,987070,360,0,Urban,Home,1,23461,Pending,02-06-2025,,13.82,3120.79
+1180d668-dee6-4035-81c7-247469789a1b,Jason Santos,50,Female,Single,1,Post Graduate,Retired,82853,71624,879885,120,1,Rural,Education,1,242277,Pending,30-01-2025,,7.91,7912.37
+d9e6b57f-e327-4d98-aa3b-18fc71018a8b,Brian Sullivan,39,Other,Married,3,Post Graduate,Unemployed,93247,28201,461829,240,0,Urban,Car,2,241067,Rejected,23-01-2025,,11.94,2154.05
+6fa7b99e-fbb9-4b81-addb-240f8915c6e9,Christian Booker,23,Female,Single,2,Graduate,Unemployed,61063,65293,519895,60,1,Rural,Education,2,345117,Approved,06-07-2025,06-07-2025,12.83,9776.63
+555e3162-cb5f-4e52-913e-642bd8aca67b,Heidi Adams,28,Female,Divorced,2,Post Graduate,Retired,117741,32954,877453,240,0,Rural,Education,1,188539,Approved,25-06-2025,25-06-2025,11,4058.22
+f07418be-f5b4-4bbc-8f80-c5268ffb7daa,Michael Taylor,23,Other,Married,3,PhD,Employed,101225,63145,654057,240,0,Semiurban,Education,3,248746,Rejected,25-08-2025,,8.41,2954.43
+41bb255a-5899-4678-80b8-28372b90c861,Ruth Wagner,26,Female,Single,0,Not Graduate,Student,54021,68693,696985,12,1,Urban,Home,2,217419,Pending,19-07-2025,,12.72,65470.12
+a74b5934-3004-4f71-9275-e78f712a4c86,Tammy Scott,25,Female,Single,0,Post Graduate,Unemployed,20573,6216,874691,360,0,Semiurban,Education,2,490990,Approved,29-03-2025,29-03-2025,7.69,2616.54
+84347b48-dc01-46b9-a806-5e5fcfdb1190,Bruce Robinson,27,Other,Married,2,PhD,Student,142059,41635,742357,36,0,Urban,Home,3,171230,Pending,10-08-2025,,14.18,23545.09
+c258002a-a545-4a8d-a6b4-812f944bb7f4,Patricia Carter,60,Other,Married,0,Not Graduate,Retired,67214,34486,612399,12,1,Rural,Personal,0,293381,Pending,04-07-2025,,12.22,57269.51
+64da6f88-d92b-40d1-96f3-ed7aa2a3bc6d,Carl Dillon,46,Other,Divorced,1,Post Graduate,Employed,30496,49885,612100,120,0,Rural,Education,2,479273,Approved,21-03-2025,21-03-2025,6.92,5453.81
+64ef6799-1a33-42dd-aa13-3f7eb48b650f,Stephanie Dodson,42,Female,Married,0,Graduate,Self-Employed,125676,62134,548072,180,0,Semiurban,Personal,5,109304,Approved,12-05-2025,12-05-2025,12.94,3438.85
+02de1ce4-f671-444b-9c27-f4210e2a7bc3,Adam Murphy,48,Other,Single,3,Not Graduate,Student,53375,5503,441797,120,1,Urban,Business,3,399763,Approved,04-06-2025,04-06-2025,12.77,4151.79
+800e1ca2-48ca-4c63-806c-9c6c4dadb3ec,Sarah Phillips,38,Other,Divorced,4,Graduate,Unemployed,65214,74520,387274,24,1,Rural,Business,5,249314,Rejected,20-06-2025,,9.44,17659.69
+3c9bfa7a-76f7-45a2-b5d9-9af84d851f33,Steven Navarro,35,Female,Single,1,Graduate,Self-Employed,133349,74287,351405,24,1,Urban,Personal,4,418131,Rejected,30-04-2025,,9.31,16005.03
+c0cbcf3e-9154-4219-a569-3af47e9cf8bb,Jason Fisher,27,Other,Single,4,PhD,Unemployed,59439,3622,845492,240,1,Rural,Business,0,450050,Pending,08-04-2025,,14.29,4026.3
+a18cfe26-f21f-4b03-9e52-1d831dd96652,Jason Gonzalez,38,Female,Divorced,2,Graduate,Unemployed,15296,61370,353348,240,0,Semiurban,Education,0,1204,Rejected,15-02-2025,,8.21,1593.16
+cdc3ec23-8b53-40d7-883f-747ca3fce560,James Watts,36,Other,Married,0,Post Graduate,Unemployed,141812,12963,923275,24,0,Semiurban,Car,0,70040,Rejected,08-03-2025,,10.04,42332.16
+9ff4c12b-b243-4d06-9f51-87a6fce51dfa,Alexis Harris,43,Male,Married,0,PhD,Self-Employed,98805,62326,602940,360,1,Urban,Education,4,159502,Approved,15-03-2025,15-03-2025,9.9,1840.64
+eb352a47-05cc-4377-9c62-786440d76c9b,Erik King,63,Female,Married,0,PhD,Unemployed,106220,55396,157513,120,0,Urban,Personal,5,238047,Pending,05-09-2025,,12.36,1474.85
+574cb906-0334-4c3a-9cb8-e6905fd047ea,Rhonda Williams,39,Other,Divorced,3,PhD,Employed,105187,9690,956999,360,0,Rural,Personal,3,12737,Rejected,21-06-2025,,8.05,2872.33
+dc534fbf-136e-486c-ac35-0c53de569d32,Rachel Smith,34,Male,Widowed,3,Post Graduate,Retired,115323,10238,544420,60,1,Urban,Car,1,366797,Rejected,22-01-2025,,12.72,10227.84
+50d3eaeb-73f3-4c58-be64-adf15b9f9143,Jessica Davidson,28,Male,Married,4,PhD,Employed,115513,36474,306982,60,1,Urban,Education,4,200105,Pending,13-07-2025,,14.02,5833.68
+55c6294c-a7c8-4cd1-807c-fe0fb1769234,Tracey Mitchell,42,Male,Single,2,Graduate,Employed,27065,31006,769728,360,1,Urban,Education,0,382839,Pending,23-07-2025,,11.56,2385.3
+5b3bea1e-4d7f-472c-8357-a60a29c3b05c,Monica Hamilton,39,Male,Divorced,1,Graduate,Student,133887,2275,442408,60,1,Urban,Car,2,232502,Rejected,04-07-2025,,10.58,8153.58
+2604ee5f-578d-4193-a5c1-bd1097e92cda,Julie Howell,65,Female,Divorced,4,PhD,Student,77191,34346,673935,180,0,Semiurban,Home,4,43551,Approved,08-06-2025,08-06-2025,10.59,4140.58
+048bcc24-c6f3-4339-bf09-7eedc2b8845e,Angel Harris,30,Male,Widowed,0,PhD,Employed,84053,65480,683636,36,0,Rural,Personal,0,424985,Approved,14-06-2025,14-06-2025,9.44,20782.53
+bcff146c-795a-4a32-b04c-6e149a0c8c62,Melissa Mcmillan,25,Other,Married,1,Not Graduate,Unemployed,95308,30396,774235,36,0,Semiurban,Home,5,285478,Rejected,25-02-2025,,11.57,23994.83
+1b11c125-b23e-4916-b73e-36e628f0d91f,Samantha Mckinney,63,Other,Single,4,Not Graduate,Self-Employed,54228,12279,114900,12,1,Semiurban,Personal,1,15304,Approved,05-05-2025,05-05-2025,12.86,10806.34
+2f684d14-eb26-4df5-aef0-9a6b8678b01f,Luke Perez,35,Male,Divorced,1,Graduate,Self-Employed,33019,19960,161771,12,1,Semiurban,Car,1,201741,Approved,16-06-2025,16-06-2025,12.71,15194.34
+1249eca2-0f35-4625-9221-e445f6d5b255,Marcus English,39,Male,Widowed,3,Graduate,Retired,73723,39298,140889,24,1,Rural,Personal,4,322115,Rejected,22-08-2025,,11.99,6574.23
+731be21a-4eb6-4406-a929-a736a81f3e4d,Melinda Palmer,45,Other,Widowed,0,Not Graduate,Retired,111077,34977,205237,24,0,Rural,Business,3,346971,Approved,01-03-2025,01-03-2025,11.3,9517.87
+880ba11c-4206-417c-a9de-d0fcba9fbef4,Annette Williams,26,Female,Single,0,Graduate,Self-Employed,36737,6337,342527,360,1,Semiurban,Education,0,92723,Rejected,14-03-2025,,11.07,1056.79
+2171aa7c-2323-4e7b-af07-febd598c1af3,Robert Mccormick,36,Other,Divorced,1,PhD,Self-Employed,95721,62272,805913,120,1,Rural,Home,3,452826,Approved,25-02-2025,25-02-2025,12.75,7572.22
+c5ff11ff-6f06-4f77-80f5-b6768bc8aa66,Leah Patton,49,Female,Married,3,Post Graduate,Employed,104019,28112,54341,240,0,Semiurban,Business,4,424295,Pending,14-06-2025,,8.95,246.69
+0002fcab-a303-4b2e-9b6a-c98796930a36,Sherry Robinson,52,Male,Divorced,3,PhD,Self-Employed,87507,30129,762193,360,1,Semiurban,Car,4,171979,Rejected,24-08-2025,,8.67,2300.76
+4d2a022b-8b6b-4ecc-aff5-29c92ce17225,Barry Johnson,54,Male,Single,3,Not Graduate,Employed,70166,36204,113040,120,1,Rural,Car,2,179281,Approved,19-04-2025,19-04-2025,11.79,1053.06
+cea88bb6-791e-4140-8db0-07e55a0bb539,Amanda Jones,52,Male,Married,4,Graduate,Employed,149361,29894,922811,180,0,Semiurban,Personal,2,38929,Pending,10-03-2025,,7.67,5519.95
+9669ae73-5da1-452a-8c47-1af8e56b67d4,Matthew Powell,58,Male,Widowed,2,Post Graduate,Student,35612,57197,409091,60,1,Rural,Business,0,371737,Approved,02-04-2025,02-04-2025,9.15,7442.05
+091089a5-d410-47a2-aa45-7a2598fe18a3,Katherine Howell,29,Other,Married,3,PhD,Retired,83907,68492,731044,120,1,Rural,Car,0,433245,Approved,10-03-2025,10-03-2025,11.9,6816.99
+455264e8-ebcd-41d6-b360-7748046a4b97,Darrell Hayden,40,Male,Divorced,0,Post Graduate,Retired,85478,62390,928759,120,0,Urban,Education,2,475901,Pending,09-03-2025,,10.23,8531.43
+f7a656ef-c8ee-436d-b278-6d32db458114,Haley Green,51,Female,Married,1,Not Graduate,Student,133290,52113,999554,180,1,Urban,Home,2,92462,Approved,21-05-2025,21-05-2025,7.08,5946.24
+08026c2d-7617-4cae-8cf6-0d63a2a691c3,Richard Rocha,42,Female,Divorced,3,Not Graduate,Unemployed,85171,7114,935562,180,1,Semiurban,Car,1,391562,Pending,09-02-2025,,12.22,5832.71
+8476e0f2-6880-42e2-b1c2-c90f6f818b22,Trevor Huffman,30,Female,Married,1,PhD,Self-Employed,84625,64751,847973,36,0,Urban,Personal,4,338619,Pending,30-07-2025,,14.64,27003.23
+a598fd39-7d65-468b-84da-03b6a6bf7d9a,John Thomas,33,Other,Married,3,PhD,Retired,102633,58089,744901,36,0,Urban,Business,4,152019,Approved,19-01-2025,19-01-2025,9.02,22558.09
+406ba10a-ac09-4c4a-bbb2-47bca7bc7807,Melissa Maddox,59,Female,Married,3,Not Graduate,Employed,43235,12819,323141,180,1,Urban,Home,3,26854,Rejected,06-08-2025,,14.07,2047.82
+6759b240-a820-44a2-8bd8-6d7934c05189,Christopher Obrien,26,Male,Single,1,Graduate,Student,30713,65044,201799,240,0,Semiurban,Car,5,385285,Pending,13-07-2025,,13.53,954.59
+391a0e5b-0194-4422-a71d-198bd9881f34,Brittany Mitchell,36,Other,Widowed,4,PhD,Unemployed,92250,45569,743760,240,1,Rural,Car,0,344505,Pending,04-07-2025,,8.78,3371.09
+5717cf22-b401-4723-8f65-1e0bdea8b0d0,Ryan Bell,39,Other,Widowed,4,Graduate,Retired,27611,20178,523581,180,0,Urban,Car,3,466305,Pending,09-08-2025,,7.51,3127.23
+cd944502-0baf-4279-bd4a-475155c301ff,Brian Norton,52,Male,Married,0,Post Graduate,Unemployed,110517,11853,151221,24,1,Rural,Education,4,308402,Rejected,21-01-2025,,12.75,7104.24
+0779320e-750e-4436-98e2-f5e9eb4140b7,Madeline Aguilar,27,Male,Divorced,1,Not Graduate,Student,84867,56717,531702,60,0,Rural,Business,3,53733,Approved,02-04-2025,02-04-2025,12.66,9983.59
+e12f0381-a394-4aed-9b0b-830e0ada6131,Joe Adams,45,Other,Widowed,1,Post Graduate,Self-Employed,111354,44119,879753,360,1,Semiurban,Car,2,9913,Rejected,23-06-2025,,6.66,2606.51
+09e5121e-d697-4354-902f-187417786a37,Kristen Nelson,41,Other,Divorced,0,PhD,Retired,47280,4907,965968,360,0,Rural,Car,3,254462,Pending,24-03-2025,,10.29,2959.35
+6b58ddb4-6335-461b-8428-fb2d7f31d889,David Peterson,65,Male,Divorced,2,Post Graduate,Retired,122855,64540,658459,180,1,Rural,Car,2,280715,Rejected,12-05-2025,,12.45,4113.54
+78bd8493-d852-47f0-86db-b58701fd526b,Eric Warner,55,Other,Married,4,Graduate,Retired,29889,64951,836019,120,0,Semiurban,Business,5,142886,Pending,27-01-2025,,6.92,7448.93
+264cfc8c-6b95-48e7-9e13-40e88af1c523,Karina Perry,22,Female,Single,4,Post Graduate,Unemployed,125743,42683,405887,120,0,Rural,Business,4,286396,Rejected,20-03-2025,,11.68,3777.46
+04c38b66-4a89-44c3-a8ea-07def3998b19,Kelly Johnson,62,Other,Single,3,Not Graduate,Employed,119577,18311,324405,240,0,Semiurban,Business,2,327150,Pending,25-05-2025,,14.72,1550.66
+47e29268-2fd0-40b0-90d9-d9ce0fa8c32e,Rachel Maddox,64,Female,Widowed,3,Graduate,Employed,144311,62871,713630,120,0,Urban,Car,5,463017,Approved,12-01-2025,12-01-2025,13.79,6767
+f798852b-d35e-4faa-8b18-74d1b7880827,Amanda Davis,50,Female,Married,2,Post Graduate,Unemployed,128205,31919,986583,60,1,Semiurban,Home,5,469299,Approved,13-08-2025,13-08-2025,9.18,17952.52
+a91e5151-a3e5-4777-9f5e-14f466091afb,Melissa Burton,61,Other,Widowed,2,Graduate,Employed,89600,15028,435607,36,0,Rural,Education,4,468698,Rejected,28-02-2025,,14.97,13911.59
+3a02b59f-cd04-4dc5-b9bf-7650908bed59,Rebecca Flores,33,Male,Divorced,2,PhD,Employed,24114,2274,918277,12,1,Rural,Car,2,298599,Approved,20-05-2025,20-05-2025,9.21,83570.86
+3fac433a-d46d-494f-be44-ce15c76d3f65,Nicole Armstrong,44,Male,Single,2,PhD,Self-Employed,81487,58440,176374,180,0,Rural,Personal,1,325138,Rejected,27-02-2025,,12.49,1102.24
+353638c1-7a7c-41fe-a93c-96d52a3d1b01,Jill Frederick,21,Female,Married,3,Graduate,Retired,149812,48162,66872,240,0,Urban,Car,2,267130,Approved,26-08-2025,26-08-2025,13.45,316.11
+cb365350-da79-4a33-8e2f-d6629f4b755e,Donna Hodge,49,Female,Single,2,Not Graduate,Retired,117542,10595,705838,60,0,Urban,Home,5,314742,Rejected,18-05-2025,,12.84,13274.46
+dcf22182-2e39-4abb-9e84-c4ea804f9756,Lauren Perez,22,Female,Married,1,Graduate,Unemployed,137940,16164,100528,36,0,Urban,Education,1,109202,Approved,15-02-2025,15-02-2025,7.22,2994.06
+d2653a0e-6209-42c9-a386-db673241b641,Megan Meyer,35,Male,Widowed,0,Graduate,Student,51489,68230,296950,180,1,Rural,Business,4,110555,Approved,23-07-2025,23-07-2025,12.26,1851.98
+f5790f6f-9bdb-41a3-bebd-a97f05f49def,Jasmin Knox,55,Male,Married,0,PhD,Student,78746,74550,880645,24,1,Rural,Car,2,94503,Approved,15-04-2025,15-04-2025,11.6,40949.99
+9e3d80ee-4ad5-4060-b86f-fe0547141198,Anthony Moore,29,Male,Married,4,Not Graduate,Self-Employed,140939,46895,136511,240,1,Rural,Car,5,436247,Approved,22-08-2025,22-08-2025,14.91,653.6
+a4ab264f-40d8-48c5-9866-7fad8903b52d,Seth Jackson,41,Other,Single,2,PhD,Unemployed,43805,61551,690144,180,1,Rural,Education,4,160009,Rejected,04-09-2025,,14.77,4400.43
+d7a0e51d-2d78-49a2-8bcd-ea5e58ea4d85,Eileen Smith,46,Other,Divorced,1,Graduate,Retired,61692,69854,840076,180,0,Rural,Business,0,400991,Approved,13-06-2025,13-06-2025,11.65,5210.8
+5cd45aa4-5c7e-4191-ae37-1cba50fea44a,Dr. Kyle Elliott DDS,43,Male,Divorced,4,PhD,Unemployed,102951,28573,336218,240,1,Urban,Business,3,47466,Pending,02-09-2025,,7.66,1508.22
+f79d9ce6-bc61-4dc7-8df6-eb1ef5d92a5f,Dylan Molina,41,Other,Single,3,Not Graduate,Unemployed,82095,67999,65553,12,1,Urban,Personal,4,426619,Rejected,05-06-2025,,10.54,6038.52
+ebba86c1-7534-4ddb-8130-4b026a6cb753,Chase Lawrence,51,Male,Widowed,2,PhD,Unemployed,87200,37175,388260,24,0,Rural,Car,0,125902,Pending,12-07-2025,,7.36,17368.16
+c33915c9-9d7e-4cd0-aa9d-feb14659f9fd,Wanda Alexander,60,Female,Married,0,Post Graduate,Self-Employed,92604,21857,640069,60,1,Semiurban,Education,1,159882,Rejected,04-06-2025,,13.71,12130.37
+d6db52fe-d7d6-4247-98f8-a61aba54bae9,Margaret Brooks,54,Male,Divorced,0,Graduate,Employed,106226,17726,654099,240,0,Rural,Car,1,448888,Pending,24-03-2025,,8.68,2961.98
+c442fe91-4a5d-4487-bed5-3e431ebd5d1b,Mr. William Harris DDS,50,Other,Widowed,1,PhD,Student,110435,23673,983724,60,1,Rural,Car,1,340906,Approved,06-06-2025,06-06-2025,12.43,18433.35
+73760786-4642-47bb-9a14-165e28fe796c,Sarah Watkins,29,Male,Divorced,1,Post Graduate,Retired,136551,49819,70594,36,0,Semiurban,Car,1,195518,Pending,27-03-2025,,14.51,2245.48
+fcfcb25a-7c52-48f1-9681-20bc32d5f9b0,Thomas Landry,55,Female,Single,3,Not Graduate,Employed,113724,62262,759260,180,1,Semiurban,Education,1,194706,Approved,04-07-2025,04-07-2025,8.15,4561.89
+998119da-40f6-40f4-98d7-ca1d44dcc078,Colleen Morales,54,Other,Widowed,2,Graduate,Retired,28985,43345,865685,24,0,Semiurban,Education,3,286847,Pending,04-02-2025,,11.17,40099.25
+bfbf1595-56af-4ccb-85b1-0bc1fdc8737b,Taylor Diaz,44,Female,Single,3,Post Graduate,Retired,78167,35166,826273,120,1,Semiurban,Business,1,318516,Approved,31-01-2025,31-01-2025,6.74,7349.7
+368347d2-7562-430c-bda4-1e319cebc924,Kerry Collins,50,Female,Widowed,3,Post Graduate,Self-Employed,111889,16422,891059,60,1,Rural,Personal,0,377903,Rejected,29-01-2025,,14.59,17017.74
+0deac9b3-a96b-4f77-b32a-f4e8b0e1b6cd,Jeff Martin,25,Female,Single,3,Graduate,Retired,85483,36503,840498,120,0,Rural,Business,4,411403,Rejected,22-03-2025,,12.8,7900.68
+8d4a9e53-a1dd-4ddc-be38-54d0f4afadfb,Zachary Stephens,49,Female,Married,1,Graduate,Self-Employed,69367,60245,387397,24,1,Rural,Education,4,301779,Pending,16-04-2025,,14.76,18524.03
+ece6cc94-8c5e-4fa4-b7db-6134eca0a0b0,David Lowery,26,Female,Divorced,4,Post Graduate,Employed,103235,48306,870544,360,1,Urban,Personal,1,144376,Approved,09-07-2025,09-07-2025,10.62,2674.99
+02f39501-b3ea-4539-b8e0-aa958810dfc9,Gregory Marsh,25,Female,Widowed,3,Graduate,Unemployed,86777,65421,493791,24,1,Semiurban,Home,1,476838,Approved,03-06-2025,03-06-2025,8.29,22280.26
+a7a294cd-ec39-4744-ab78-09a262a6937a,Maurice Sanders,56,Other,Widowed,4,Post Graduate,Retired,46471,69532,729895,360,1,Rural,Business,0,398691,Pending,20-05-2025,,10.33,2236.93
+c6908a23-f099-4154-b009-28a86c71d762,Ariana Kelly,38,Other,Divorced,0,Not Graduate,Student,139659,28356,665553,180,0,Semiurban,Personal,2,257200,Rejected,12-02-2025,,9.82,4060.61
+76c44ec5-af46-4481-8d52-9a260c58fd1e,Michael Jacobs,47,Other,Single,4,Not Graduate,Unemployed,66783,22132,76594,12,0,Semiurban,Home,0,170220,Pending,31-03-2025,,14.09,7282.17
+8f560497-4718-4499-8ab1-39580305f427,Carmen Wilson,52,Other,Married,1,Not Graduate,Employed,149197,48772,984736,180,1,Urban,Home,3,106754,Pending,16-03-2025,,7.06,5856.99
+cc6257cc-c58f-412e-8a8b-7e8f5a4e347e,Christopher Sanchez,32,Male,Single,4,Not Graduate,Student,40939,5162,421994,360,1,Semiurban,Home,2,1175,Rejected,24-04-2025,,14.25,1339.24
+4edd9402-7f1e-45ca-897a-7bbd87ec80f9,Daniel Moon,34,Male,Married,0,Graduate,Self-Employed,89889,46728,471062,24,0,Rural,Personal,2,251557,Rejected,03-05-2025,,11.99,21980.93
+962da267-76ca-487c-ab27-aca212df5178,Maria Green,56,Female,Widowed,3,Post Graduate,Retired,131916,60058,820077,12,1,Urban,Personal,1,468699,Rejected,03-09-2025,,13.82,77784.3
+801d90af-1e3c-432b-96e2-be0f7b24262a,Stephanie Brown,40,Female,Widowed,3,Post Graduate,Unemployed,26937,35941,101535,120,0,Semiurban,Home,5,104340,Approved,10-03-2025,10-03-2025,12.86,954.94
+11cda3cd-1425-404c-8b73-0662557f6088,Juan Wu,23,Female,Divorced,1,Post Graduate,Self-Employed,118326,1666,897678,120,1,Rural,Car,1,170020,Pending,18-01-2025,,13.64,8501.01
+0b74ef42-94ae-4cc2-9136-c4285ee09d8a,Mr. Aaron Rodriguez MD,51,Male,Single,0,PhD,Student,23278,42472,964083,24,0,Semiurban,Education,2,155380,Pending,11-06-2025,,12.61,45235.58
+5a78e295-54a9-4c3a-837f-a8ecd321ae33,Sally Thornton,32,Female,Divorced,4,Not Graduate,Self-Employed,141084,54501,999717,180,0,Urban,Home,2,168349,Approved,31-08-2025,31-08-2025,12.53,6249.9
+e6c9ff02-4e39-4fea-8f31-4bfe4bcdd25a,Cheryl Reeves,57,Other,Married,2,Post Graduate,Self-Employed,75638,62490,146741,120,1,Rural,Education,5,279801,Approved,16-01-2025,16-01-2025,13.32,1385.72
+4c05370d-da71-4047-84b4-7746f0e30f4f,Lauren Fischer,40,Other,Single,3,Post Graduate,Retired,66127,66920,988571,120,1,Urban,Business,1,26318,Rejected,23-08-2025,,9.27,9001.76
+f050073c-8eb7-4d4d-9229-7284eb8b0a1f,Walter Weaver,36,Female,Widowed,4,Not Graduate,Self-Employed,87476,55757,844111,360,0,Rural,Business,5,365402,Pending,07-05-2025,,7.93,2530.69
+92c5a649-3ed8-4116-897c-22333802c96d,Nicholas Sandoval,58,Female,Single,1,PhD,Employed,45230,32160,967219,60,1,Rural,Personal,4,48561,Rejected,11-08-2025,,14.8,18506.12
+80fe185f-b6ed-44a8-bf98-ba2d6d1ca81d,Jeremy Johnson,42,Female,Divorced,3,Post Graduate,Unemployed,93282,25736,637235,36,1,Urban,Personal,5,75364,Rejected,30-01-2025,,7.71,19065.72
+f0c0763a-4ba1-4f16-9af8-4991d6e4ace5,Virginia Robbins,62,Other,Divorced,0,Graduate,Student,81274,69560,251345,120,0,Urban,Business,4,257600,Pending,01-09-2025,,8.05,2263.15
+836b8ba4-cab4-40d1-bc80-50f865b0343e,Brandon Smith,53,Male,Divorced,4,Graduate,Employed,40092,54023,937036,60,1,Semiurban,Education,3,121887,Pending,21-03-2025,,10.83,17308.62
+5dad05ff-8b4b-4a37-9d58-0b5b1d6513cc,Mark Jones,62,Other,Divorced,1,Not Graduate,Student,113948,24765,972553,60,1,Urban,Personal,4,413066,Approved,17-06-2025,17-06-2025,12.89,18298.58
+0cb51cda-d554-4215-a346-3b69266cd647,Jonathan Simmons,24,Other,Divorced,2,Post Graduate,Unemployed,148681,24015,651158,36,0,Rural,Business,2,451717,Approved,06-02-2025,06-02-2025,12.98,20435.51
+596bd023-dc7d-47f4-a9ec-c900ab895c48,Kayla Thompson,21,Other,Divorced,3,Not Graduate,Student,26885,8046,193593,24,1,Semiurban,Business,5,41865,Pending,09-06-2025,,14.1,9203.73
+0980bf6e-7a00-48d6-a785-ebfe40761215,Grace Sanchez,37,Other,Single,4,PhD,Employed,73504,47564,923728,120,1,Urban,Business,3,405517,Pending,28-03-2025,,13.16,8710.76
+e685f7e5-f696-424d-9126-b06d188a6caa,Kathleen Carlson,51,Male,Married,1,Graduate,Employed,31473,17673,453305,180,1,Rural,Home,3,382028,Pending,18-06-2025,,11.31,2803.19
+ed7e228b-8a21-4157-b7be-3d2bfde92378,Zachary Acosta,28,Female,Single,0,Post Graduate,Employed,61781,34390,187255,12,0,Semiurban,Car,1,38320,Pending,22-03-2025,,13.27,17675.31
+e798a3a6-063b-48c3-9823-7f0b11a998d2,Paige Holland,41,Female,Widowed,1,Graduate,Unemployed,128518,60757,506034,360,0,Urban,Personal,1,108817,Approved,31-05-2025,31-05-2025,9.23,1535.39
+281d1bb1-0f22-460f-90ab-e885e8edc970,Richard Hendricks,54,Female,Single,3,Not Graduate,Unemployed,101247,69377,102908,360,1,Semiurban,Car,5,279659,Pending,14-08-2025,,8.92,311.35
+4e8e956a-1a43-4274-a7c4-78cbbf4383e3,Ronald Valencia,21,Other,Married,1,Graduate,Student,70499,60307,644044,180,0,Semiurban,Car,3,409494,Approved,30-06-2025,30-06-2025,10.26,3945.13
+d80cf93d-8231-4c1e-86c8-8b711bde1b85,Katie Brown,42,Female,Single,2,Graduate,Employed,33462,16637,896428,60,0,Rural,Car,3,465397,Approved,10-06-2025,10-06-2025,8.42,16198.45
+1dfa9e24-fb97-4030-a8c7-0264774292db,Diane Gonzalez,22,Female,Married,1,Not Graduate,Unemployed,60544,30827,511238,120,0,Semiurban,Car,1,234250,Pending,16-05-2025,,10.04,4688.05
+ce5e1c4a-6377-48c6-b67d-1d28f9df4b95,Nicholas Nguyen,37,Male,Married,0,PhD,Employed,32090,73721,345176,12,1,Urban,Home,1,150182,Rejected,27-06-2025,,14.89,33047.73
+2b72b696-fdde-4106-a37e-5bc69f02b4f9,David Henderson,36,Other,Married,1,Post Graduate,Self-Employed,98588,47839,599445,120,1,Rural,Business,2,307217,Rejected,14-07-2025,,8.49,5419.48
+b053c465-508c-46c8-b08a-cea9ea0d98e7,Sean Edwards,42,Male,Divorced,3,Not Graduate,Unemployed,74032,2371,984453,12,0,Rural,Education,2,323419,Approved,08-06-2025,08-06-2025,13.66,93244.11
+a2da5be6-0f9a-4003-95fc-a91ec180db0b,Glenn Jackson,31,Other,Divorced,4,Post Graduate,Retired,85002,44024,544329,24,0,Semiurban,Home,5,22477,Approved,09-04-2025,09-04-2025,14.68,26009.85
+961eab63-3ba5-4e38-ba25-7ee793398d07,Barry Wiggins,56,Male,Divorced,3,PhD,Employed,25278,67804,87581,12,0,Rural,Home,1,130486,Rejected,11-06-2025,,11.96,8171.31
+5e04d51a-2229-4a6d-8b5c-505f3d0c68e3,Debra Pearson,43,Other,Single,1,PhD,Employed,124361,56865,930166,60,1,Rural,Personal,0,397788,Approved,20-04-2025,20-04-2025,8.1,16758.49
+a3e689ff-7402-418b-9938-16dd5c6c52ab,Tiffany Carter,52,Female,Divorced,0,Graduate,Employed,90272,10648,164295,24,0,Rural,Home,5,217929,Rejected,19-04-2025,,11.12,7606.86
+20e0c94d-0255-4770-857f-07f77cc17f85,John Crawford,21,Female,Widowed,3,Graduate,Self-Employed,93519,43209,403737,120,0,Semiurban,Car,5,131753,Pending,01-09-2025,,9.65,3689.15
+9d2ef5ff-9e7e-443f-8bb8-f71705fcc748,Mitchell Davis,49,Female,Married,3,Not Graduate,Retired,51455,47539,899160,120,0,Semiurban,Personal,0,478730,Rejected,01-02-2025,,12.35,8418.39
+51e34c69-4468-4b7e-b36c-a012624df3f4,Brian Phillips,58,Male,Married,3,Post Graduate,Employed,106546,26378,184743,60,0,Rural,Education,0,347661,Approved,11-02-2025,11-02-2025,12.34,3459
+b6306435-1421-415e-be33-80b5890ada6f,Rachel Gonzales,29,Other,Single,0,PhD,Retired,47061,15045,899847,180,1,Rural,Personal,3,386050,Rejected,05-04-2025,,14.56,5727.03
+23516834-0488-4e77-84ea-6770c1c296e9,John Cook,49,Female,Widowed,3,Post Graduate,Self-Employed,48299,45614,393487,180,1,Semiurban,Education,2,40870,Approved,15-03-2025,15-03-2025,13,2470.22
+4205f353-4fcf-4c2c-bd2a-9d9cfb32905b,Heidi Weber,37,Female,Married,0,Not Graduate,Self-Employed,113561,38663,982786,12,1,Urban,Car,4,379105,Pending,07-07-2025,,10.59,90571.92
+791d6de8-0553-4260-95f5-b6f1780e22e8,Kristen Pena,47,Male,Divorced,0,Not Graduate,Student,31904,65526,406715,120,1,Urban,Home,2,13485,Pending,01-09-2025,,7.76,3652.3
+041e7d81-5174-48c2-8479-af6bbd2d6b81,Amy Bailey,27,Male,Married,2,Post Graduate,Self-Employed,135247,4068,922848,12,1,Urban,Education,5,242738,Approved,15-08-2025,15-08-2025,8.21,83217.82
+848efa2f-463c-45f7-9ad0-1a5635ab4d5e,Brenda Farrell,65,Other,Widowed,3,Graduate,Self-Employed,148896,57544,756333,120,1,Semiurban,Education,4,199028,Approved,06-01-2025,06-01-2025,6.69,6724.43
+a7468a94-4cee-4ab3-811c-5c0a7c7cce5f,Caitlin Cruz,62,Female,Single,0,PhD,Retired,127981,63222,714681,180,0,Rural,Business,3,117890,Pending,05-06-2025,,9.98,4366.7
+c2b2bb2a-937b-47c5-a09d-bc75860285b7,Anita Long,27,Female,Widowed,0,Graduate,Self-Employed,68458,71381,730827,360,1,Semiurban,Business,2,447049,Approved,11-08-2025,11-08-2025,14.77,2329.92
+1e32c7dc-f027-414c-aeff-c65309f2fc3d,Anthony Turner,23,Female,Married,3,Not Graduate,Student,113315,36171,725397,12,0,Urban,Education,1,170629,Pending,12-03-2025,,11.88,67631.18
+0a0685ba-d185-4e5d-911c-e5a5976ea41b,Amanda Harris,60,Male,Single,4,Post Graduate,Employed,140142,9616,256035,36,1,Rural,Home,2,297037,Rejected,11-04-2025,,11.97,7963.4
+7888b73f-e0b0-4475-ac7e-a35304dbe6d8,Logan Velez,51,Other,Widowed,0,PhD,Retired,46753,67976,519234,60,0,Rural,Car,5,179436,Approved,11-04-2025,11-04-2025,13.18,9794.48
+0d4e750e-d522-4d9e-9555-12b4ba26a638,Kevin Fowler,43,Male,Widowed,0,Post Graduate,Retired,107621,17058,437823,24,0,Semiurban,Education,3,342505,Pending,25-05-2025,,7.63,19634.54
+ab4ae19e-08ee-48f5-8179-5716b6ed2a32,Amy Robinson,63,Female,Married,2,Post Graduate,Employed,43965,66110,724519,360,1,Rural,Education,5,62522,Approved,20-06-2025,20-06-2025,10.35,2220.85
+3603868b-24be-43bd-a600-16488af1ddcb,Jennifer Cooper,60,Female,Widowed,2,PhD,Self-Employed,20450,9703,854365,120,0,Urban,Personal,0,71538,Rejected,05-05-2025,,12.11,7981.91
+3c41eb74-c906-41a3-9a49-0780dacda4af,Allen Hill,63,Male,Divorced,1,Post Graduate,Employed,118926,11722,595113,120,0,Rural,Personal,5,476369,Pending,21-08-2025,,8.34,5372.88
+1212c71c-3bf1-4f5b-88e2-0653e55c55eb,Erin Schmidt,40,Male,Single,4,Graduate,Self-Employed,26596,51626,515874,12,1,Rural,Car,5,124019,Rejected,28-05-2025,,8.59,46682.3
+140deb52-1511-4949-9559-f907c54bd068,Tamara Williams,23,Other,Married,4,Graduate,Self-Employed,94184,38460,458236,180,0,Semiurban,Education,2,289246,Approved,27-06-2025,27-06-2025,14.19,2907
+31358901-98ba-43c0-b846-47a196a31bee,Timothy Blackwell,24,Other,Single,2,Graduate,Unemployed,120931,27587,879054,180,1,Rural,Home,1,406352,Approved,25-06-2025,25-06-2025,13.17,5526.81
+042f4964-4cec-404e-bebf-598f0dffc7a5,Barry Martin,23,Other,Married,3,Post Graduate,Unemployed,123852,59419,662490,120,0,Rural,Business,5,361529,Pending,06-03-2025,,8.09,5967.38
+1da4912d-3b44-43ad-8c94-e6c8625183b9,Duane Faulkner,54,Other,Married,1,Graduate,Retired,113029,36034,887905,60,0,Urban,Car,0,104813,Rejected,18-01-2025,,13.32,16769.57
+6b3f6c89-90f9-42ec-b9f8-6d3e4aafbaf8,Johnny Norman,43,Other,Married,3,Post Graduate,Unemployed,98043,38890,73521,120,0,Urban,Car,4,274397,Pending,21-04-2025,,14.52,701.64
+91274eb1-ef70-41a9-926e-561a9e8a92bc,Lindsey Martinez,43,Male,Widowed,3,Not Graduate,Unemployed,50272,38542,771255,12,0,Urban,Home,3,192097,Rejected,13-03-2025,,14.64,73680.56
+f4ae6f20-5fda-4aaf-9c1d-65edea643ef6,Robert Oliver,50,Other,Divorced,4,Graduate,Retired,41018,60879,670155,120,0,Urban,Personal,0,183297,Rejected,10-06-2025,,8.03,6033.07
+2a8d0ee7-571c-49ac-8231-91b3ccf11fe0,Patricia Stanley,59,Male,Single,4,Graduate,Employed,39879,53552,809370,360,0,Semiurban,Personal,2,320090,Rejected,21-04-2025,,12.48,2528.83
+fa6188d5-771b-4579-87d6-c05659b333cc,Gail Ortega,58,Male,Widowed,0,Graduate,Unemployed,52560,10441,594307,240,0,Rural,Car,4,371994,Rejected,16-06-2025,,9.02,2699.64
+8b228da0-11a1-4710-aabd-a14ee8e27693,Elizabeth Walker,52,Female,Widowed,2,Post Graduate,Student,90402,42095,906920,36,0,Urban,Education,2,440788,Approved,18-05-2025,18-05-2025,14.98,28966.02
+16aee97f-72c1-4366-b2bc-bc96a608a6b0,Patricia Roman,38,Other,Married,1,Not Graduate,Unemployed,91416,11054,806070,12,0,Urban,Home,1,239236,Pending,01-06-2025,,12.67,75683.26
+14d0e362-9e5e-44d7-8cd6-5431695eb251,Lisa Harrison,64,Female,Married,4,Post Graduate,Self-Employed,81131,2892,913724,24,0,Semiurban,Personal,3,363302,Pending,01-04-2025,,13.89,43360.01
+21d9d293-e4e9-4c91-ad75-2a35d7aa0650,Jillian Martin,53,Male,Single,0,PhD,Student,145160,11631,432315,60,0,Rural,Business,5,14225,Pending,22-07-2025,,14.39,8242.09
+dc2637e9-46b2-4a05-aa59-ff4965a65c0d,Daniel Tate,61,Other,Widowed,3,Not Graduate,Employed,19225,44556,964743,12,0,Semiurban,Car,3,226909,Approved,12-06-2025,12-06-2025,10.63,88941.27
+1b3bb0d0-81bd-4f1b-983b-8cdbae84a553,Robert Greer,47,Male,Widowed,0,Not Graduate,Student,53897,58350,274332,12,1,Rural,Home,0,101412,Approved,11-03-2025,11-03-2025,7.3,24529.85
+3b601de4-3a84-4e35-a4aa-bcd86efd5a72,Alicia Stevenson,31,Other,Single,1,Post Graduate,Self-Employed,55449,7290,859835,120,0,Rural,Education,5,406090,Pending,13-05-2025,,12.97,8094.63
+2b019d42-ef0a-4ed8-bf6d-b8db73120b97,Sandra Nguyen,53,Female,Divorced,2,Graduate,Student,113423,26259,643705,240,1,Rural,Home,4,412330,Approved,20-08-2025,20-08-2025,14.13,3061.09
+86ead421-2062-46db-91c5-71c8754c00c9,Sean Olson,49,Female,Divorced,2,Graduate,Self-Employed,55799,33140,167944,120,0,Urban,Home,0,371823,Rejected,04-02-2025,,10.14,1541.45
+7cbab951-dc83-46f3-83d2-d701e31b7bd6,Tiffany Guerra,44,Female,Single,3,Post Graduate,Unemployed,132056,36874,183288,36,0,Rural,Business,0,163205,Approved,17-08-2025,17-08-2025,9.87,5593.85
+15d6dd5f-5b19-4a7c-80f7-4c7067d78be5,Adriana Marshall,29,Other,Divorced,1,Post Graduate,Self-Employed,141040,35491,882346,120,1,Semiurban,Home,1,154474,Pending,15-07-2025,,8.74,7995.53
+a4da6db3-f286-4a1d-bc88-1748ff5d2b21,Claudia Hammond,62,Male,Divorced,4,PhD,Employed,107977,24967,66085,12,1,Urban,Car,3,303304,Approved,13-04-2025,13-04-2025,6.96,5890.38
+3f67b340-f4ef-4030-9d47-3113a66d8487,Kristin Le,48,Other,Married,2,Graduate,Unemployed,146695,50540,516183,360,1,Urban,Education,3,241229,Approved,24-01-2025,24-01-2025,14.5,1641.75
+2018f6e5-f8b7-4c3b-98dc-911a35c96719,Thomas Stone,34,Other,Single,0,Graduate,Self-Employed,122093,1399,532242,240,1,Semiurban,Personal,1,246118,Approved,15-04-2025,15-04-2025,12.37,2492
+236ad5bc-8059-41d7-86f7-d4eb8499ea86,Andrea Gray,26,Female,Married,2,Graduate,Student,104302,13071,869871,36,1,Rural,Personal,2,276938,Pending,20-02-2025,,14.03,27553.16
+d25cd264-22c2-4dc4-9c09-6d67b494f742,Nicholas Rogers,54,Female,Married,4,Graduate,Student,57549,26411,737611,24,1,Semiurban,Car,4,400224,Rejected,23-05-2025,,8.77,33429.15
+9fb465ac-1f58-4208-91b1-913ba61567f8,Regina Richardson,50,Female,Widowed,4,Post Graduate,Unemployed,68626,67506,233510,120,0,Semiurban,Personal,0,59546,Rejected,28-06-2025,,7.76,2096.92
+b0721f0c-1efb-4089-96e2-f86b2d1fd8cd,Michelle Bradford,35,Other,Married,4,Graduate,Employed,44406,57544,864157,180,1,Semiurban,Business,0,81591,Approved,11-07-2025,11-07-2025,14.84,5513.32
+6e6aa1f7-43d3-4da1-9313-7cd9fcf02768,Marc Dillon,45,Male,Married,4,PhD,Employed,135218,597,473318,120,1,Urban,Home,3,412210,Rejected,15-03-2025,,10.66,4364.78
+96012062-6a95-4d82-8148-c6edef67df95,Justin Rose,51,Other,Single,1,Not Graduate,Unemployed,21809,74187,557812,60,1,Semiurban,Car,4,122477,Approved,31-05-2025,31-05-2025,11.73,10387.39
+845ae304-54ff-4ede-8ff8-cacc6e22b540,Theresa Huynh,56,Female,Widowed,4,Not Graduate,Employed,121720,26625,116385,36,1,Rural,Car,2,441068,Pending,27-04-2025,,14.83,3712.36
+7f4c2e4a-6501-4024-a42c-fbb798f14479,Cynthia Rowland,60,Other,Widowed,4,Graduate,Retired,121716,70881,424239,180,1,Rural,Business,4,309152,Pending,23-05-2025,,8.5,2557.22
+c4b77468-11a9-4e8e-bb14-41863df6113a,Michael Fleming,59,Male,Widowed,3,Post Graduate,Retired,134823,72305,85471,24,1,Rural,Personal,3,405030,Pending,18-01-2025,,11.2,3960.16
+16ed3710-c3b6-4b41-af2a-5bdd1af9d564,Earl Walker Jr.,29,Female,Widowed,2,Graduate,Self-Employed,91986,41063,945265,12,1,Urban,Personal,4,58368,Rejected,20-08-2025,,11.4,87752.1
+fa12fd81-e93b-479a-9371-9edd8bb5fafa,Sara Payne,47,Male,Widowed,2,Not Graduate,Self-Employed,25328,11623,495894,12,0,Rural,Home,2,5692,Rejected,22-05-2025,,8.52,44845.35
+b922a138-27aa-4285-b9b7-cf31569c5abc,Holly Harris,54,Female,Married,4,Not Graduate,Unemployed,33438,60741,598351,60,0,Semiurban,Car,4,428467,Approved,24-04-2025,24-04-2025,9.44,10913.92
+a1ca33d4-befe-4664-acda-30ba3f59a423,James Malone,41,Female,Widowed,3,Graduate,Unemployed,112723,45739,470912,240,0,Semiurban,Business,2,43678,Pending,07-02-2025,,12.5,2207.4
+2bcdcb5a-54de-45d0-ba1f-1204d750d713,Frank Harrison,29,Other,Divorced,1,Post Graduate,Retired,41142,52645,54159,36,1,Rural,Personal,5,199616,Approved,28-08-2025,28-08-2025,7.72,1620.56
+34e72ced-2f24-41c6-9df4-95de380c4ff2,Kathy Buchanan,26,Female,Widowed,2,Graduate,Retired,88172,30489,413867,60,1,Rural,Car,4,316693,Rejected,14-07-2025,,7.64,7424.77
+c0508c2c-c8ec-44fd-8ee3-cd47e3c2c96f,Ashlee Crawford,37,Male,Widowed,1,Post Graduate,Student,38244,47441,999787,60,0,Semiurban,Education,3,411689,Pending,27-02-2025,,7.58,17926.18
+baca9818-4059-4f08-a449-b6ba41f326c5,Christine Fisher,41,Other,Divorced,1,PhD,Unemployed,52090,66093,453395,36,1,Urban,Education,4,103317,Approved,09-09-2025,09-09-2025,12.02,14108.14
+9b8c22bc-259d-4790-982c-9070c3bfdc1e,Alex Rivera,56,Other,Single,0,Not Graduate,Self-Employed,25701,1252,941767,180,1,Urban,Business,5,494349,Pending,08-02-2025,,12.6,5891.28
+f64bd611-0ec0-4a86-84c2-895e9bbdfae5,Paul Brown,40,Female,Single,1,Not Graduate,Employed,109195,12553,704923,24,0,Semiurban,Education,2,197659,Rejected,04-04-2025,,7.71,31636.36
+c8921b29-5074-4e17-b019-6becc3f05ac2,Dylan Dickson,64,Other,Single,2,Graduate,Unemployed,28161,43388,277268,60,1,Rural,Home,2,20800,Approved,10-06-2025,10-06-2025,12.71,5208.48
+0c9f3c1e-cd2c-48ef-9201-f48f1e5ff559,Teresa Garcia,23,Female,Single,2,Post Graduate,Student,48298,12872,682726,360,0,Semiurban,Car,5,302863,Approved,20-07-2025,20-07-2025,14.71,2175.43
+1c67648b-a345-430d-802a-1ce989f94061,Thomas Chavez,36,Other,Single,3,PhD,Self-Employed,116459,60244,821907,60,1,Semiurban,Personal,3,105671,Approved,01-06-2025,01-06-2025,8.09,14806.65
+b2064b94-e792-407c-9ea1-31025b2b2e20,Erin Meyer,23,Other,Widowed,4,PhD,Employed,147836,11268,884666,12,0,Urban,Business,3,90558,Approved,26-06-2025,26-06-2025,12.98,83291.3
+d8df1e83-3ae2-4152-931c-a262016032b5,Jim Allen,52,Female,Married,4,PhD,Student,112923,41394,695919,240,0,Semiurban,Personal,5,311203,Rejected,12-05-2025,,9.33,3170.2
+5ccb7909-b352-4063-8447-f0878e3ea433,Debbie Patrick,46,Male,Widowed,4,Not Graduate,Student,15149,5463,756513,24,1,Rural,Personal,2,3736,Rejected,29-04-2025,,9.3,34452.86
+526717da-baf4-45ac-8105-6aad08d7f675,Nicole Brown,38,Other,Single,4,PhD,Student,96476,341,106563,240,1,Semiurban,Education,3,221239,Rejected,19-08-2025,,8.09,479.93
+67e74f1a-b1ed-4ee7-9bde-46216d4daa67,Melissa Carr,36,Female,Single,4,Post Graduate,Student,95290,74806,293397,24,1,Urban,Car,1,100077,Pending,26-01-2025,,10.1,13459.59
+420dab81-8934-4b9a-be40-079de69b1edb,Andrea Lee,50,Male,Married,1,Not Graduate,Unemployed,89686,3560,469436,120,0,Rural,Home,0,110174,Pending,20-05-2025,,8.79,4255.83
+bc77c2bc-3060-477d-8bae-8c036b6abfd5,John Briggs,57,Female,Widowed,1,Graduate,Employed,111421,18809,789613,120,1,Urban,Home,4,282472,Pending,08-08-2025,,14.11,7508.56
+7802fee5-0d54-4b6e-905e-e2e2f35fbf9d,Kyle Spencer,54,Other,Divorced,0,PhD,Self-Employed,128322,13371,488763,60,1,Rural,Personal,1,363632,Rejected,08-08-2025,,11.62,9092.62
+a9307197-bae4-4ea5-9e54-50b54907d5d6,Amy Williams,28,Male,Divorced,3,Graduate,Unemployed,115030,39460,399085,12,0,Rural,Car,3,227761,Pending,16-06-2025,,11.59,37111.58
+57fabc08-73d1-4694-a7da-4b96e9eef7b2,Jessica Singh,37,Female,Widowed,4,PhD,Unemployed,149637,35278,410654,240,0,Semiurban,Business,4,458357,Pending,28-03-2025,,7.01,1831
+0e3918e4-b431-4b61-aa4d-e51c8e040c3d,Dr. Jennifer Velazquez,34,Male,Widowed,4,Not Graduate,Retired,110774,16609,486892,60,1,Rural,Business,1,272948,Rejected,01-08-2025,,8.79,8828.16
+0513507f-c4e9-4309-bf33-3190ff228d0c,Ryan Taylor,36,Other,Single,3,Not Graduate,Employed,94440,67015,699161,36,1,Semiurban,Car,3,412996,Rejected,31-07-2025,,9.26,21219.54
+f3f038b4-aedf-4dd9-aafc-01ea230bee7a,Katherine Smith,46,Male,Married,4,PhD,Employed,124791,72606,171236,24,0,Semiurban,Home,1,148425,Pending,20-06-2025,,7.21,7649.25
+f8c1bffc-05f1-4bb2-9d0f-2f9fe8a9d616,George Williams,28,Male,Divorced,1,PhD,Student,42749,67613,717676,12,0,Urban,Car,4,317603,Rejected,10-05-2025,,14.57,68520.12
+43a39f73-fb49-4161-9035-454b63cfb0a2,Sandra Holland,65,Female,Married,4,Graduate,Employed,94385,74803,704951,12,0,Rural,Personal,2,452779,Approved,03-06-2025,03-06-2025,9.61,64391.4
+62a5e8a5-e251-41b9-8467-fed783b9f38e,Shelia Stone,51,Female,Married,3,PhD,Student,113126,384,75519,240,0,Rural,Education,5,230649,Approved,07-09-2025,07-09-2025,11.12,349.65
+0de5cd23-cb61-4d95-a6f8-9cf8f381d7f7,Tammy Jackson,34,Female,Single,1,Graduate,Self-Employed,134362,47404,668419,120,0,Urban,Education,4,156109,Rejected,01-05-2025,,10.18,6137.2
+cf025e09-268e-4a52-aa21-d023fbfdda60,Alicia Perez,37,Female,Widowed,4,PhD,Retired,130866,61419,122219,24,0,Urban,Education,2,252119,Pending,31-03-2025,,14.52,5831.88
+f3c7e79c-a74c-4de5-8d11-55be2c339363,Erin Bauer,60,Other,Widowed,3,Not Graduate,Unemployed,53879,51538,308537,12,0,Semiurban,Education,5,126098,Rejected,09-09-2025,,12.28,28868.78
+ce674301-cc42-44e9-802a-b85e5c405f57,Patricia Norton,49,Female,Married,4,Not Graduate,Retired,78561,36916,427931,12,1,Rural,Personal,1,125259,Rejected,29-03-2025,,8.64,38742.02
+d0d3ece4-f965-4aec-a571-8f00767b56c0,Cesar Hughes,24,Female,Single,4,Post Graduate,Retired,106924,70512,737916,36,0,Rural,Car,5,351176,Approved,05-03-2025,05-03-2025,8.59,22258.42
+7f73049d-9a29-4ae1-b2c1-232fe54632ae,Robert Barber DDS,61,Male,Widowed,0,Graduate,Self-Employed,54577,6358,345555,240,0,Rural,Education,3,244436,Rejected,08-07-2025,,10.09,1585.09
+0a70e8d1-fdc8-4ceb-93a1-b2b319ed2b3c,Tony Stanley,44,Male,Married,4,PhD,Student,100230,21444,895697,12,0,Rural,Business,0,407293,Pending,08-09-2025,,7.67,80366.41
+2a5490db-2709-4298-8f51-886a9a66c4f1,Laura Brown,61,Male,Widowed,2,PhD,Unemployed,30486,37428,631865,12,1,Urban,Home,0,96667,Approved,04-04-2025,04-04-2025,13.68,59858.68
+0f77c80d-8031-47fd-a76b-da3906d0a9e8,Stacey Roberts,38,Other,Single,2,Not Graduate,Retired,72225,58373,755647,60,0,Rural,Personal,2,180111,Rejected,02-06-2025,,11.54,14047.48
+f62af6e5-897c-43f6-b2bc-c8781f6acb84,Jennifer Ruiz,46,Male,Divorced,0,Post Graduate,Employed,53877,52439,752750,240,0,Semiurban,Car,1,393940,Rejected,26-04-2025,,9.94,3448.22
+09c9af1b-abbd-497f-a59b-6cb8c82bbbdc,Janet Fuller,34,Female,Married,1,Post Graduate,Retired,143873,56319,859963,36,0,Urban,Business,4,282493,Rejected,02-06-2025,,14.17,27272.77
+ed4c1c54-d335-44cf-80e2-8dd517b707b1,Nicholas Jackson,43,Male,Married,1,Post Graduate,Retired,84350,51054,166194,360,1,Semiurban,Education,4,253474,Rejected,19-07-2025,,13.66,524.71
+09ddb76f-2f34-46b7-b882-2f7f50fd3cfd,John Reynolds,55,Other,Divorced,3,Not Graduate,Retired,64966,63219,430277,180,0,Rural,Home,3,261772,Approved,06-08-2025,06-08-2025,6.72,2551.06
+9193b3f8-e946-4737-b3d3-b44d6dc40c36,William Santiago,45,Other,Widowed,2,Not Graduate,Retired,147726,1722,676217,240,0,Urban,Business,3,88864,Approved,28-04-2025,28-04-2025,12.61,3172.87
+4505d102-0e57-4f77-9cf3-c15552034760,Lisa Thompson,65,Male,Divorced,1,Graduate,Retired,117956,26321,98282,120,0,Urban,Home,1,337310,Approved,22-08-2025,22-08-2025,14.03,933.92
+245dfa51-0422-4b5a-8f77-e40f83a0b05b,Douglas Mcgee,36,Female,Married,0,Graduate,Employed,37616,13743,284253,240,0,Rural,Home,2,50796,Approved,25-03-2025,25-03-2025,9.21,1293.47
+cc8b0259-4d00-45c7-ad2b-3f9dce5428a1,Christopher Lopez,61,Female,Widowed,2,Graduate,Student,26313,55291,871953,60,0,Rural,Business,3,126435,Rejected,17-01-2025,,10.52,16061.37
+c26bfc67-d2f2-4bae-95e2-d7312d98e2f9,Courtney Johnson,42,Female,Widowed,0,Not Graduate,Student,37385,71809,296419,180,1,Semiurban,Business,5,433476,Approved,14-07-2025,14-07-2025,9.63,1805.36
+bcf377a0-1431-4c77-aaaf-57850f27f5a7,David Reid,31,Male,Divorced,1,PhD,Retired,57820,39983,97972,240,1,Rural,Education,0,50907,Rejected,03-07-2025,,10.79,452.26
+3e20f681-9ce3-4e83-96ac-87050e823681,Mr. Phillip Silva,23,Male,Married,4,Not Graduate,Unemployed,50141,53826,957828,12,0,Rural,Car,3,480035,Approved,17-03-2025,17-03-2025,11.26,88806.62
+74e71b23-6a60-468f-850d-9e796ba6ccc2,Kimberly Malone,46,Other,Divorced,1,PhD,Employed,79282,72146,689495,240,1,Rural,Business,0,244380,Rejected,23-03-2025,,10.55,3175.99
+0174caa2-d1c3-4c2f-87d9-90defe1eabc5,Stacy Gregory,52,Other,Divorced,3,Not Graduate,Student,133212,72413,354783,24,1,Urban,Personal,4,366135,Pending,02-06-2025,,13.9,16837.41
+0723749e-4511-46ac-8ef1-02f66162d757,Kristin Chang,40,Male,Divorced,1,Post Graduate,Retired,49484,62703,775721,12,0,Semiurban,Education,2,181101,Rejected,24-04-2025,,8.63,70222.14
+44d0b4ce-2cad-4b79-9433-26298e48c6d3,Ashley Morris,59,Other,Single,1,PhD,Employed,109317,410,249860,24,1,Rural,Education,1,227923,Pending,07-09-2025,,13.92,11860.02
+21894874-8a94-474c-b21b-6cd332bd6056,George Blair,44,Male,Widowed,0,PhD,Student,44757,39942,76764,120,0,Rural,Personal,4,338699,Approved,01-09-2025,01-09-2025,11.98,716.34
+d6393589-089d-4f9f-a0c9-f0da74c24a69,Olivia West,43,Other,Married,3,PhD,Employed,82985,18710,55393,60,1,Rural,Car,1,194753,Approved,07-09-2025,07-09-2025,11.74,1031.6
+4c6bf9f3-2c74-48b1-99e5-009cb7510495,Sandra Lucas,57,Male,Single,4,PhD,Unemployed,90180,7537,230477,240,0,Semiurban,Education,4,404892,Rejected,09-04-2025,,8.07,1037.82
+448e3043-c489-4c70-bc15-b9a9ba55b0da,Melissa Young,64,Other,Married,1,Post Graduate,Employed,62700,1729,202004,24,0,Rural,Car,3,292839,Pending,10-08-2025,,8.97,9171.82
+106a2f6b-d450-449b-af51-624dd7cd8b10,Mike Valdez,29,Female,Widowed,3,Graduate,Self-Employed,64036,14591,73973,24,1,Urban,Education,3,446315,Approved,28-07-2025,28-07-2025,13.39,3494.92
+2e23c623-b50e-4412-8064-bf328306961f,Edward Davis,25,Female,Single,2,PhD,Employed,82847,23553,392897,36,0,Semiurban,Education,0,423119,Pending,08-01-2025,,11.91,12213.64
+430d29fa-2064-4285-ba5e-174a439aa5a6,Mary Gonzalez,55,Male,Divorced,2,Graduate,Retired,66290,48801,224121,60,0,Rural,Personal,3,182335,Approved,12-07-2025,12-07-2025,10.29,4119.72
+4a7633cd-86a2-452e-9a58-9445dda51049,Jason Shepard,37,Female,Married,3,Not Graduate,Unemployed,102584,27642,755804,12,0,Semiurban,Car,4,237837,Pending,17-07-2025,,14.68,72229.67
+fc37c960-e6e6-4869-9d9d-7a4789c083b3,Kathryn Johnson,29,Male,Married,3,Post Graduate,Student,90205,29455,297672,36,0,Urban,Home,4,104926,Pending,02-03-2025,,7.28,8870.63
+2852c55e-6a6f-428c-82c8-c9d912c8f153,Nicole Roberts,55,Male,Divorced,0,PhD,Employed,129948,16489,789673,360,1,Semiurban,Personal,3,285969,Rejected,22-04-2025,,8.84,2387.44
+1631bff7-c17e-4b20-85ef-f27e589f5e28,James Taylor,60,Male,Married,0,PhD,Employed,102559,35285,391653,36,0,Rural,Business,0,380615,Approved,17-05-2025,17-05-2025,14.19,12423.02
+a49e5238-5da9-4a89-a617-67d1730ea666,James Mcmillan,54,Other,Widowed,1,Post Graduate,Unemployed,28724,17375,372931,24,1,Rural,Personal,0,360301,Approved,17-08-2025,17-08-2025,10.82,17220.09
+b4288f99-937e-434f-9961-80589b8208c7,Joshua Santiago,28,Other,Married,0,Post Graduate,Unemployed,58278,65494,624024,120,0,Urban,Personal,0,321982,Approved,26-05-2025,26-05-2025,14.24,5940.71
+61a157d7-6248-47eb-9868-97313727b1f1,Mia Erickson,47,Male,Divorced,1,Not Graduate,Retired,67044,31483,537609,120,0,Rural,Business,4,434229,Rejected,25-02-2025,,9.05,4885.52
+5708d417-9687-4db4-ba8f-ec1b52106db1,Kevin Garrett,41,Female,Divorced,4,Graduate,Retired,58400,45809,827266,12,0,Urban,Education,3,384125,Rejected,04-09-2025,,11.04,76549.68
+a7355503-9f0a-4fef-bbe5-f962eb28bd17,Nicolas Torres,58,Male,Divorced,2,Not Graduate,Employed,37602,41668,420765,360,0,Semiurban,Education,5,267597,Pending,25-05-2025,,9.57,1280.65
+fe19eb99-6033-4448-a366-bca6b608b819,Dr. Elizabeth Shaw,64,Female,Single,4,Post Graduate,Retired,31005,8870,981654,180,0,Semiurban,Personal,4,174101,Rejected,10-05-2025,,11.92,6103.71
+12284439-bb9c-4e0b-984d-f2124acb92ea,Jonathan Miller,24,Male,Divorced,4,Post Graduate,Self-Employed,134985,41390,981857,24,0,Rural,Car,1,290352,Approved,08-05-2025,08-05-2025,7.81,44105.83
+7e55ead9-8a67-4c5c-b293-a035592de8fb,Melvin Bates,22,Female,Divorced,4,Not Graduate,Retired,139444,64936,655313,12,0,Urban,Personal,4,420268,Pending,25-03-2025,,7.98,58967.25
+08676b2f-81d4-467e-8449-cbefd9f8af58,Cassandra Perry,62,Male,Single,3,Not Graduate,Employed,67916,19284,811543,60,0,Semiurban,Home,4,126553,Approved,15-04-2025,15-04-2025,8.51,14676.76
+a46e62b1-6f02-4f53-8771-8dfa5a7799a4,Elizabeth Garcia,39,Other,Single,1,PhD,Employed,140050,31089,403305,12,0,Rural,Car,1,78308,Approved,19-02-2025,19-02-2025,10.24,37050.29
+3c6890be-f12a-4a97-b7f2-69b6a3e20895,Peter Barnett,58,Other,Single,2,Post Graduate,Employed,107698,1452,821824,120,0,Rural,Car,4,2801,Approved,30-04-2025,30-04-2025,8.93,7460.11
+204cd433-a696-4fd2-81ec-dc83ef3fbdd9,Chad Jones,47,Female,Widowed,1,Not Graduate,Self-Employed,50402,37516,925391,180,0,Urban,Personal,4,459683,Rejected,01-02-2025,,7.48,5525.61
+e7c83755-a7d5-42e5-83f6-82a35c66bbd6,Dorothy Grant,45,Other,Married,4,Not Graduate,Self-Employed,70819,18056,458632,36,0,Semiurban,Education,3,174296,Approved,05-07-2025,05-07-2025,12.1,14281.29
+14e69f79-f253-460c-8516-d5f9f5d4213b,Kevin Torres,38,Male,Widowed,4,Post Graduate,Employed,125413,39557,228200,12,1,Urban,Business,3,24706,Rejected,02-05-2025,,7.68,20477.15
+002ecc0e-907f-469c-8918-e95b79b46eed,Courtney Robinson,59,Female,Divorced,3,PhD,Unemployed,108708,32276,621533,36,0,Urban,Personal,0,399621,Pending,27-03-2025,,7.3,18525.14
+30bd2bf6-8504-4fb6-8858-ce6c279b3aca,Henry Huff,25,Male,Divorced,3,PhD,Student,116102,31047,640207,240,0,Urban,Education,4,395251,Pending,03-06-2025,,12.64,3004.7
+00696c2d-41e0-4b0e-9b7f-ac7a572ef486,Craig Gray,53,Male,Widowed,0,PhD,Employed,117796,29052,977674,240,0,Urban,Personal,5,101601,Rejected,29-05-2025,,9.41,4456.97
+c6b74f43-450c-4628-b770-d23231d7b2fb,Emma Martin,45,Male,Widowed,4,Not Graduate,Employed,148462,65815,276545,60,1,Semiurban,Home,1,344434,Pending,28-06-2025,,12.66,5192.59
+92e24f4c-3409-4917-8a90-a84566de8411,Charles Colon,25,Other,Widowed,2,Graduate,Unemployed,92634,45036,510961,180,1,Rural,Business,4,290634,Pending,03-06-2025,,13.03,3208.55
+429c1e8b-7c88-485a-980f-b8e2ec39a140,Anthony Bean,60,Female,Married,3,PhD,Retired,90665,32552,901085,240,1,Rural,Education,5,229636,Pending,07-08-2025,,9.65,4116.83
+c7e129da-3147-4f06-a633-3e907a4045a2,Arthur Baxter,46,Male,Single,0,PhD,Unemployed,119345,11773,308067,60,1,Rural,Personal,4,384762,Pending,09-09-2025,,6.78,5482.57
+71ee8cc4-1a6b-4c2a-a59b-08762ba4a7b5,Sandra Brown,46,Other,Married,4,Graduate,Employed,102772,21287,996261,240,1,Semiurban,Education,3,436501,Rejected,11-03-2025,,10.06,4568.69
+4ffdd59e-4503-47d9-90fa-dffb0991da12,Joshua Kerr,64,Male,Divorced,2,Not Graduate,Self-Employed,100867,35649,893937,36,0,Semiurban,Education,1,479187,Approved,12-08-2025,12-08-2025,13.24,28119.28
+c0ea01c0-1f7f-4d2f-bf5e-c9dfc4cfcf19,Lisa Ortiz,31,Female,Divorced,4,Not Graduate,Retired,112996,17988,790468,120,1,Semiurban,Car,1,295479,Rejected,19-08-2025,,10.93,7307.22
+f8711aed-ae34-4e26-a2ac-22e81622b38e,Alyssa Jones,25,Female,Divorced,2,Post Graduate,Self-Employed,124066,24202,884457,12,1,Rural,Home,5,430191,Rejected,16-06-2025,,12.19,82689.36
+b14ce60a-08c4-465b-accc-a9dcccd00b9a,Daniel Santiago,59,Male,Widowed,2,Not Graduate,Employed,26499,14901,825922,12,1,Urban,Business,5,398514,Approved,22-01-2025,22-01-2025,9.35,75262.14
+971dde39-1978-4fc0-83da-1b805571f7a4,Shane Robinson,41,Other,Divorced,2,Post Graduate,Self-Employed,41169,3556,431984,120,1,Rural,Personal,5,225800,Rejected,11-01-2025,,6.55,3835.66
+1fb8b620-af9b-4857-a901-ade57a6801ee,Todd Young,34,Other,Divorced,3,Graduate,Unemployed,91180,15576,423409,360,0,Urban,Home,3,301245,Approved,06-09-2025,06-09-2025,11.18,1307.63
+4a3b7307-6e63-402b-ac45-641a87bcbbf3,Miguel Lopez,63,Male,Widowed,1,Post Graduate,Student,32793,50869,715390,180,0,Urban,Car,0,384556,Rejected,28-03-2025,,9.55,4353.94
+b1fad5ce-437e-4991-b8d7-540014dbd61a,Jasmine Miller,25,Female,Married,4,PhD,Employed,110504,16650,275410,360,1,Rural,Personal,4,36324,Pending,11-08-2025,,12.75,862.57
+59e47203-1097-4453-9651-953f4ecaf58c,Kenneth Gardner,45,Female,Single,2,PhD,Student,92332,67398,985484,120,1,Urban,Home,4,414221,Pending,24-07-2025,,6.79,8769.99
+92edd43f-c559-4596-a05c-014f3767bbe5,Katie Lucas,24,Other,Single,1,PhD,Unemployed,146845,41793,848499,120,1,Rural,Education,4,174983,Pending,08-05-2025,,9,7707.2
+9a3f58fc-32a7-495d-968f-5fd0754dffbb,Joshua Flores,45,Female,Divorced,3,Not Graduate,Employed,52564,24892,273185,36,0,Rural,Education,5,5991,Approved,27-07-2025,27-07-2025,6.9,8112.08
+7a8b3899-90d5-4c1f-85ed-3178041a515d,Tina Patterson,35,Other,Widowed,0,PhD,Retired,30768,63466,588480,12,0,Semiurban,Business,0,20876,Rejected,25-03-2025,,6.82,52384.53
+08bf6f1c-79d7-46a2-a801-41d4bcba3cee,Michael Rocha,29,Other,Widowed,3,Not Graduate,Employed,25073,14817,328618,36,1,Rural,Business,4,278890,Pending,10-01-2025,,13.52,10362.42
+e35e67bd-a7fe-479f-9d1c-0e261102842c,Lindsey Williams,39,Female,Single,0,Post Graduate,Student,79241,36243,835337,24,1,Semiurban,Car,5,291405,Rejected,04-05-2025,,8.88,37896.46
+48e25734-d778-451d-8a05-fa68bb54e5a3,Ashley Jordan,32,Female,Widowed,3,Graduate,Retired,113997,12166,408225,60,0,Rural,Education,3,370945,Rejected,17-01-2025,,12.92,7682.79
+539f070f-3aeb-44bd-a566-15a1328fe9f0,Allison Rodriguez,35,Male,Married,3,Post Graduate,Retired,137278,2008,163620,360,0,Urban,Car,1,473716,Pending,31-01-2025,,10.84,503.77
+d32f36f2-798b-4839-a95f-8f9184e8bd9d,Christina White,37,Male,Married,0,Post Graduate,Employed,73527,25962,472622,36,1,Semiurban,Car,1,299098,Approved,24-04-2025,24-04-2025,14.24,14997.87
+f52989ca-694f-46ef-9b5b-17ab79d48fbe,Carlos Garcia MD,41,Other,Single,4,Post Graduate,Self-Employed,35916,9417,356870,360,1,Semiurban,Education,1,7148,Pending,07-06-2025,,8.21,1072.69
+e2a62cc9-89bd-45f0-8a66-a511c088e4ce,Erin Brown,23,Female,Married,3,Graduate,Retired,128331,31164,406133,60,0,Urban,Home,2,119652,Rejected,10-07-2025,,7.24,7258.95
+090141ef-f8f3-42d1-9ebd-da1878f4ec9f,Brian Wilson,40,Male,Divorced,0,Graduate,Employed,121511,71085,576999,360,1,Semiurban,Personal,5,122030,Rejected,05-01-2025,,12.5,1803.12
+368bc09c-b53d-4973-8653-09dfe56ba652,Paul Blair,64,Female,Married,2,Graduate,Employed,125146,23881,597372,120,0,Urban,Education,2,241668,Approved,09-02-2025,09-02-2025,14.34,5691.96
+13b535f2-239f-4906-9418-1d08f07198bd,Kathleen Carroll,51,Other,Single,3,PhD,Retired,131215,51495,264396,180,0,Semiurban,Education,0,410921,Rejected,14-05-2025,,9.6,1609.88
+45f12227-11d2-4a43-9b90-c89191c4e5c7,Brian Dawson,24,Other,Single,1,Not Graduate,Unemployed,69717,13915,336147,24,0,Semiurban,Car,0,150945,Approved,19-02-2025,19-02-2025,12.16,15709.27
+ffa7a277-e52c-42f5-9ec4-e5235404b25c,Mark Foley,24,Female,Divorced,3,PhD,Student,90238,3566,533600,36,0,Urban,Personal,2,463156,Approved,24-06-2025,24-06-2025,10.87,16433.4
+0082d5b1-378c-427f-998c-a01e4157b2f8,Vanessa Vaughan,23,Female,Divorced,3,Post Graduate,Student,138756,34365,592542,180,0,Semiurban,Car,0,474425,Rejected,23-05-2025,,14.49,3768.9
+97108f75-50cf-41f6-8616-719f289500ae,James Lopez,50,Other,Single,3,Graduate,Student,128464,53492,700809,240,1,Semiurban,Home,4,19296,Pending,27-01-2025,,10.84,3236.57
+8ce3d8ef-7458-43da-97ef-c460e7bb3d90,Tara Griffin,57,Other,Divorced,0,Graduate,Unemployed,21139,12002,862450,240,0,Urban,Home,0,283596,Pending,11-04-2025,,12.03,4025.84
+5e53e02e-777d-434e-8c97-e832f9b6bc0e,Shannon Mcfarland,65,Other,Single,3,PhD,Self-Employed,77745,58880,850440,120,0,Urban,Business,2,81053,Approved,21-02-2025,21-02-2025,8.56,7693.65
+58ed93b7-2e91-4e66-a027-9c3ad450a3fe,Deborah Brown,27,Other,Single,0,Not Graduate,Self-Employed,73381,2837,592473,240,0,Semiurban,Personal,3,160119,Rejected,07-06-2025,,10.01,2715.75
+0ff2a342-4397-46e5-b596-1e99ab398af8,Matthew Burgess,65,Female,Widowed,0,Graduate,Self-Employed,128748,43725,774727,180,0,Semiurban,Personal,1,350266,Rejected,09-03-2025,,8.9,4687.1
+059d4fbf-28cf-4cb6-b1c6-a838d7ea860e,Daniel Gray,62,Other,Divorced,2,Not Graduate,Employed,108585,67796,884555,180,0,Urban,Business,1,417597,Approved,05-05-2025,05-05-2025,8.49,5331.41
+efbeb784-35d4-4f48-9cea-e58c1b0e59fd,Denise Hall,51,Female,Single,0,Not Graduate,Student,72224,27469,197069,36,0,Urban,Business,1,342923,Pending,29-05-2025,,14.6,6273.36
+7a15549c-8c01-4c0f-9fa7-c4530d37d881,Cindy Garcia,31,Male,Single,4,Graduate,Unemployed,68580,44173,586158,180,1,Urban,Education,5,266925,Rejected,18-02-2025,,14.89,3741.32
+47479d6f-3333-4eef-b2f0-fe8a9c7a2007,Christian Miller,29,Male,Divorced,1,Post Graduate,Unemployed,79723,57107,853550,24,1,Rural,Business,4,98968,Approved,25-08-2025,25-08-2025,6.61,37915.4
+2e838202-683b-4f95-9cb7-ed28bb1fd17a,David Baker,57,Other,Widowed,2,Not Graduate,Retired,31553,1056,226996,240,0,Semiurban,Car,0,13540,Approved,11-04-2025,11-04-2025,6.77,1009.85
+78cc685c-7a1a-4d77-a483-0dac69b48edf,Molly Rios,54,Male,Widowed,4,Graduate,Student,140505,15963,783382,180,1,Semiurban,Car,0,67877,Pending,09-02-2025,,10.86,4824.76
+6b9de062-9a04-41d5-a165-af620e594d3c,Sheila Harrison,51,Male,Widowed,3,PhD,Employed,87555,5514,638188,360,0,Urban,Car,4,39684,Pending,22-05-2025,,12.21,1989.2
+0b7e6f85-ca83-40f8-aa30-476cb14b9bf1,April Steele,64,Other,Single,2,Post Graduate,Retired,40950,5394,284729,240,0,Rural,Personal,1,289736,Approved,03-01-2025,03-01-2025,9.39,1297.77
+14564eab-d212-4cf0-aca7-96b5dc6f5acc,Linda Miller,49,Female,Divorced,4,Graduate,Unemployed,90901,65512,346557,36,0,Urban,Business,0,175356,Pending,09-04-2025,,12.86,10864.56
+3ee388b7-4b17-4e86-83e9-c5907b168708,Stephanie Phillips,33,Other,Single,3,Post Graduate,Employed,19658,729,977477,12,1,Rural,Personal,1,486439,Approved,03-09-2025,03-09-2025,11.47,90799.47
+4976d7d1-2664-4c95-a2a1-d8971bf6f062,Olivia Taylor,48,Female,Widowed,2,Post Graduate,Student,37314,53529,806243,24,0,Urban,Education,0,370954,Pending,30-03-2025,,12.21,37695.22
+5bef0612-2e2d-4f08-a7fe-cf551888e6e2,Cheryl Bell,51,Male,Widowed,4,Post Graduate,Unemployed,46273,10007,933017,240,1,Rural,Personal,2,115781,Rejected,07-04-2025,,7.52,4179.92
+d7bc6129-d94a-42d0-b220-6a2b304d3529,Shannon Silva,23,Female,Married,3,PhD,Employed,109394,46535,77839,120,1,Rural,Home,5,183219,Approved,20-05-2025,20-05-2025,14.44,742.32
+d743f16d-c73b-4f3f-9b8d-8750ad6b3df6,Anita Washington,21,Female,Married,4,Graduate,Employed,130312,19648,576132,360,0,Urban,Education,4,327629,Approved,22-05-2025,22-05-2025,10.48,1768.09
+e4870f30-9e12-439c-b3d0-d930a203be9e,Nichole Jefferson,38,Male,Widowed,0,Not Graduate,Self-Employed,34846,13069,741577,24,1,Urban,Car,5,92573,Rejected,17-01-2025,,7.53,33225.74
+6e8969d4-776a-4484-9064-932fa04d01ed,Brian Morris,37,Other,Married,1,PhD,Self-Employed,94127,54892,692427,60,0,Semiurban,Home,1,40384,Rejected,01-07-2025,,14.39,13201.12
+85fe6370-55fb-428f-ae89-aa2fea569745,Bryan Guerrero,47,Male,Single,4,Post Graduate,Student,130310,67993,75962,24,1,Urban,Education,1,192197,Approved,20-06-2025,20-06-2025,11.37,3524.95
+7ed46976-5c73-499d-b305-364186ae437f,Thomas Jordan,35,Female,Widowed,1,Graduate,Employed,66151,59101,67493,60,0,Rural,Personal,1,433837,Rejected,17-01-2025,,12.75,1268.31
+f2999ffb-ef92-4be3-9800-57f7c334215a,Cynthia Perry,42,Male,Married,3,Not Graduate,Self-Employed,105369,17822,815175,60,1,Urban,Business,0,155310,Pending,12-04-2025,,10.83,15057.64
+67d49178-3c31-4996-9f6f-852d84e60c9c,Cynthia Wood,47,Female,Divorced,4,Graduate,Employed,84991,51724,850798,180,0,Semiurban,Education,3,360719,Pending,09-02-2025,,7.22,5067.92
+76f88c41-774c-4785-ae64-50c643a1fa15,Ronnie Richards,55,Female,Married,3,Graduate,Student,37095,64847,400262,36,0,Rural,Education,1,190827,Rejected,18-07-2025,,13.44,12612.7
